@@ -5409,16 +5409,6 @@
 		)
 		(uuid "12c67096-222f-4159-84ee-ef103eb9e335")
 	)
-	(text "LED is 2V fwd,  20 mA rated\n(5v - 2v) / 150ohm =  20 mA"
-		(exclude_from_sim no)
-		(at 137.922 183.134 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-		)
-		(uuid "1e1192cb-0522-4b1f-be77-a8f6f32ac4f9")
-	)
 	(text "Gas Sensor 1: MQ-x"
 		(exclude_from_sim no)
 		(at 266.192 44.958 0)
@@ -5789,12 +5779,6 @@
 		(uuid "d6d866f1-57f4-4af8-a087-8de987968ad1")
 	)
 	(junction
-		(at 130.81 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6dc1b80-9522-4eb1-bfce-490577c1337b")
-	)
-	(junction
 		(at 21.59 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5863,16 +5847,6 @@
 			(type default)
 		)
 		(uuid "010ecb72-79b3-48a9-a872-72dcc6b910cc")
-	)
-	(wire
-		(pts
-			(xy 130.81 163.83) (xy 130.81 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01b91c8e-f5b6-49cf-abfd-3d0100c0a1ba")
 	)
 	(wire
 		(pts
@@ -6033,16 +6007,6 @@
 			(type default)
 		)
 		(uuid "13c0ff76-ed71-4cd9-abb0-92c376825d5d")
-	)
-	(wire
-		(pts
-			(xy 130.81 173.99) (xy 130.81 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13ffde91-da1a-463f-a269-855571224680")
 	)
 	(wire
 		(pts
@@ -6423,26 +6387,6 @@
 			(type default)
 		)
 		(uuid "46ddb759-f308-4d62-8966-78f4549b9b1c")
-	)
-	(wire
-		(pts
-			(xy 130.81 151.13) (xy 130.81 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "473cb0a3-8315-4b8a-8362-1f7ae9c3307c")
-	)
-	(wire
-		(pts
-			(xy 142.24 173.99) (xy 130.81 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "487e92f2-3e38-4fb0-bcfe-263ba6d0114f")
 	)
 	(wire
 		(pts
@@ -10424,88 +10368,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 130.81 158.75 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1f634a80-5a5c-4394-9482-0e28de92208a")
-		(property "Reference" "R1"
-			(at 133.35 157.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "85"
-			(at 133.35 160.0199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 132.588 158.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 130.81 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2c8d171b-07fc-4be1-aa46-6f1ffcc71bdd")
-		)
-		(pin "1"
-			(uuid "887f01ac-53dc-4870-8cab-9af23bf23e20")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 201.93 85.09 0)
 		(unit 1)
@@ -13431,87 +13293,6 @@
 			(project "Ingredients"
 				(path "/f365b6a7-e6ac-433f-bafa-d173330fa0b6"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 130.81 167.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bd916de5-8b7c-4bfb-abf5-9bf562542a9a")
-		(property "Reference" "D2"
-			(at 132.588 165.608 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "H178CAD"
-			(at 132.588 168.148 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "KMLib_Connectors:H178CAD_P2.54mm_RightAngle_LED"
-			(at 130.81 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 130.81 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a8e14200-1d56-438a-bed5-083f1d04c219")
-		)
-		(pin "1"
-			(uuid "f8c8c329-62ed-4e4a-9f98-d7ea7d82b5e7")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "D2")
 					(unit 1)
 				)
 			)
