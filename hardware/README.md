@@ -33,7 +33,7 @@
 | SD Card Reader      | Data Logging                                                    | N/A                    |                                                                                           |
 | Real Time Clock     | Global Local Time                                               | N/A                    |                                                                                           |
 | Piezo Buzzer        | Auditory Feedback                                               | N/A                    | For Alarm                                                                                      |
-| Large LED           | Visual Feedback                                                 | N/A                    | For Alarm                                                                            |
+| Status LED (D1)     | Visual Feedback                                                 | N/A                    | For Alarm, set by firmware; no separate alarm LED                                    |
 | MQ-7                | Carbon Monoxide                                                 | CO                     | 10～500ppm, needs cycled coil heating.                                                                                |
 | MQ-137              | Ammonia Gas                                                     | NH₃                    | 5～500ppm                                                                                  |
 | MQ-8                | Hydrogen Gas                                                    | H₂                     | 100～1000ppm                                                                               |
@@ -52,7 +52,7 @@
 | SD Card Reader      | Data Logging                                                    | N/A                    |                                                                                           |
 | Real Time Clock     | Global Local Time                                               | N/A                    |                                                                                           |
 | Piezo Buzzer        | Auditory Feedback                                               | N/A                    | For Alarm                                                                                      |
-| Large LED           | Visual Feedback                                                 | N/A                    | For Alarm                                                                            |
+| Status LED (D1)     | Visual Feedback                                                 | N/A                    | For Alarm, set by firmware; no separate alarm LED                                    |
 | MQ-7                | Carbon Monoxide                                                 | CO                     | 10～500ppm, needs cycled coil heating.                                                                                |
 | MQ-137              | Ammonia Gas                                                     | NH₃                    | 5～500ppm                                                                                  |
 | MQ-8                | Hydrogen Gas                                                    | H₂                     | 100～1000ppm                                                                               |
