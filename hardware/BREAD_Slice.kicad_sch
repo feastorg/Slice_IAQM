@@ -6076,7 +6076,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 125.73) (xy 25.4 128.27)
+			(xy 33.02 123.19) (xy 33.02 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6766,7 +6766,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 119.38) (xy 25.4 121.92)
+			(xy 33.02 116.84) (xy 33.02 119.38)
 		)
 		(stroke
 			(width 0)
@@ -7346,7 +7346,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 144.78) (xy 16.51 144.78)
+			(xy 27.94 144.78) (xy 26.67 144.78)
 		)
 		(stroke
 			(width 0)
@@ -8035,7 +8035,7 @@
 		(uuid "19fc17b0-745c-4a7d-b505-c5759685b4e6")
 	)
 	(label "E_STOP"
-		(at 16.51 144.78 0)
+		(at 16.51 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11081,7 +11081,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 25.4 125.73 90)
+		(at 33.02 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11092,7 +11092,7 @@
 		(fields_autoplaced yes)
 		(uuid "46602199-94d5-4d83-af75-d654d7a885a5")
 		(property "Reference" "#FLG02"
-			(at 23.495 125.73 0)
+			(at 31.115 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11103,7 +11103,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 21.59 125.7299 90)
+			(at 29.21 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11114,7 +11114,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 125.73 0)
+			(at 33.02 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11125,7 +11125,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 125.73 0)
+			(at 33.02 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11136,7 +11136,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 25.4 125.73 0)
+			(at 33.02 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11329,7 +11329,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 25.4 119.38 0)
+		(at 33.02 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11340,7 +11340,7 @@
 		(fields_autoplaced yes)
 		(uuid "5720c4d1-c98d-49e0-b80a-66030e853992")
 		(property "Reference" "#PWR05"
-			(at 25.4 123.19 0)
+			(at 33.02 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11351,7 +11351,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 25.4 114.3 0)
+			(at 33.02 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11361,7 +11361,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 119.38 0)
+			(at 33.02 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11372,7 +11372,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 119.38 0)
+			(at 33.02 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11383,7 +11383,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 25.4 119.38 0)
+			(at 33.02 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11747,7 +11747,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 25.4 128.27 0)
+		(at 33.02 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11757,7 +11757,7 @@
 		(dnp no)
 		(uuid "714a87b6-556d-4cf0-8241-d2ed28a0e4b9")
 		(property "Reference" "#PWR06"
-			(at 25.4 134.62 0)
+			(at 33.02 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11768,7 +11768,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 25.527 132.6642 0)
+			(at 33.147 130.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11778,7 +11778,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 128.27 0)
+			(at 33.02 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11789,7 +11789,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 128.27 0)
+			(at 33.02 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11800,7 +11800,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 25.4 128.27 0)
+			(at 33.02 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12244,7 +12244,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 25.4 121.92 90)
+		(at 33.02 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12255,7 +12255,7 @@
 		(fields_autoplaced yes)
 		(uuid "949bc75b-7dfd-4e95-b51d-d3e766f263d7")
 		(property "Reference" "#FLG01"
-			(at 23.495 121.92 0)
+			(at 31.115 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12266,7 +12266,7 @@
 			)
 		)
 		(property "Value" "12V"
-			(at 21.59 121.9199 90)
+			(at 29.21 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12277,7 +12277,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 121.92 0)
+			(at 33.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12288,7 +12288,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 121.92 0)
+			(at 33.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12299,7 +12299,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 25.4 121.92 0)
+			(at 33.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16014,6 +16014,279 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "32d4c417-e28a-428c-8527-306e60dcee49")
+	)
+	(wire
+		(pts
+			(xy 16.51 129.54) (xy 26.67 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42aa72b6-9b2a-42b5-91b1-2862695ee6d4")
+	)
+	(wire
+		(pts
+			(xy 26.67 137.16) (xy 26.67 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c8e1e74-90ac-4f01-8a85-e77b2400a461")
+	)
+	(wire
+		(pts
+			(xy 25.4 137.16) (xy 26.67 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ed7cf97-28af-416d-bf28-2fd3c0c67316")
+	)
+	(junction
+		(at 26.67 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd198e0e-3912-44ee-985e-37895280527e")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 26.67 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "75fe708d-c1d1-42a2-975d-2c9594463985")
+		(property "Reference" "R17"
+			(at 25.4 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 25.4 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 26.67 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 26.67 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d7e12cfc-b537-48ff-bd9e-849a6fcdbcb3")
+		)
+		(pin "1"
+			(uuid "736accdf-e9ad-43db-b462-932ba65112bb")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 21.59 137.16 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bfcbb70-4af0-4ef4-90a4-1da7c875bc94")
+		(property "Reference" "R18"
+			(at 21.59 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 21.59 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 21.59 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 21.59 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4a5af06e-445b-4ff4-836b-d72c4feae7d5")
+		)
+		(pin "1"
+			(uuid "87a47a59-5e89-4355-8ec0-eb624bd0486c")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 17.78 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "811ca3bb-f33d-48d5-8735-ad10330c0bfa")
+		(property "Reference" "#PWR046"
+			(at 17.78 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 17.907 141.554 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 17.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "877767e6-2db7-483d-b9f8-d4dca65e04cb")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
