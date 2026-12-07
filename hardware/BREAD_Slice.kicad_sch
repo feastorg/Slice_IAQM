@@ -7908,7 +7908,7 @@
 		)
 		(uuid "057547d4-b752-4096-8408-ccad3f532096")
 	)
-	(label "Soft_CLK"
+	(label "GS2"
 		(at 63.5 172.72 180)
 		(effects
 			(font
@@ -8038,7 +8038,7 @@
 		)
 		(uuid "2abb7177-e88b-4001-8961-7d6db728c01d")
 	)
-	(label "Soft_DAT"
+	(label "GS1"
 		(at 63.5 170.18 180)
 		(effects
 			(font
@@ -8078,7 +8078,7 @@
 		)
 		(uuid "478bfd3f-620a-4a21-86aa-b8d317887be4")
 	)
-	(label "GS2"
+	(label "Soft_DAT"
 		(at 63.5 160.02 180)
 		(effects
 			(font
@@ -8108,7 +8108,7 @@
 		)
 		(uuid "5d96285f-5da2-40cb-9e73-718f9e5594f2")
 	)
-	(label "GS1"
+	(label "Soft_CLK"
 		(at 63.5 162.56 180)
 		(effects
 			(font

@@ -40,10 +40,10 @@ parts, not connectors.
 | D11 / D12 / D13 | DI / DO / CLK | SPI to the microSD card and the RTC |
 | A0 | GS4 | gas sensor 4 (U5) |
 | A1 | GS3 | gas sensor 3 (U4) |
-| A2 | GS2 | gas sensor 2 (U3) |
-| A3 | GS1 | gas sensor 1 (U2) |
+| A2 / A3 | Soft_DAT / Soft_CLK | software I2C option for the BME280 and ENS160 (JP1/JP2) |
 | A4 / A5 | I2C_DAT / I2C_CLK | bus I2C |
-| A6 / A7 | Soft_DAT / Soft_CLK | software I2C option for the BME280 and ENS160 (JP1/JP2) |
+| A6 | GS1 | gas sensor 1 (U2) |
+| A7 | GS2 | gas sensor 2 (U3) |
 
 ## Status
 
@@ -69,7 +69,9 @@ through the case's status window. There is no separate alarm LED.
 Solder jumpers on the back:
 
 - **JP1 / JP2** put the BME280 and ENS160 on the bus I2C (1-2, bridged by
-  default) or on the software I2C lines A6/A7 (2-3), for a stack where
-  their addresses would conflict on the bus.
+  default) or on the software I2C lines A2/A3 (2-3), for a stack where
+  their addresses would conflict on the bus. A2 and A3 are
+  digital-capable; A6 and A7 are analog inputs only on the Nano, so they
+  carry gas sensors 1 and 2.
 - **JP3** (open by default) ties the BME280's SDO to GND; open, PR1
   (4.7k to 3.3 V) holds it high. SDO sets the BME280's I2C address.
