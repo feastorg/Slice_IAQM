@@ -11171,7 +11171,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e13a0bd-a89e-4c36-9d3d-0ad947da9b56")
 		(property "Reference" "U1"
-			(at 31.75 87.63 0)
+			(at 31.75 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11181,7 +11181,7 @@
 			)
 		)
 		(property "Value" "AP63205WU-7"
-			(at 31.75 96.52 0)
+			(at 31.75 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
