@@ -18050,7 +18050,7 @@
 			(uuid "af940d50-8f6b-4e58-89e9-058f0b9152e9")
 		)
 		(embedded_fonts no)
-		(model "DS3234S#.stp"
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/DS3234S.stp"
 			(offset
 				(xyz 0 0 0)
 			)
