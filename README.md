@@ -1,24 +1,73 @@
-# Industrial Air Quality Monitor
+# Industrial Air Quality Monitor (IAQM)
 
-Industrial air quality monitor and alarm for BREAD.
+IAQM monitors air quality and raises an alarm. It carries four MQ-series
+analog gas sensors (U2-U5; the fourth, U5, is drawn as an MQ-7 with a
+heater switched between 1.8 V and 5 V), a Bosch BME280 for temperature,
+humidity and pressure, a ScioSense ENS160 for TVOC, eCO2 and AQI, a
+DS3234 real-time clock with a coin cell, a level-shifted microSD card
+for logging, and an alarm buzzer and LED. The sensor choices are listed in
+[`hardware/README.md`](hardware/README.md).
 
-## Introduction
+**Board:** S, 70 × 100 mm · **MCU:** Arduino Nano ·
+**Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-[Short introduction on the project.]
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_IAQM/)
 
-## Usage
+## Connections
 
-[Explain how to use the project. Include examples and screenshots if applicable.]
+The bus socket on this board is J2. The gas sensors are board-mounted
+parts, not connectors.
 
-## Documentation
+| Ref | Label on the board | What it carries |
+| --- | --- | --- |
+| J3 | (none) | microSD card slot, top edge, through the TXB0104 level shifter (U8) |
+| BT1 | (none) | coin cell for the RTC (Keystone 3000 holder, 12 mm cell), top edge |
+| J1 | 5V I2C Connector (back) | JST SH, 4 pin: pin 1 GND, 2 +5V, 3 I2C_DAT, 4 I2C_CLK |
 
-Please refer to the [docs](/docs) for more info.
+## Nano pin map
 
----
+| Pin | Net | Purpose |
+| --- | --- | --- |
+| D2 | (E-stop) | E-stop input, LOW = stop: bus E_STOP through R17 (1k), 100k pull-down R18 |
+| D3 | INT | bus INT |
+| D4 | SYNC | bus SYNC |
+| D5 | LED | WS2812B status LED |
+| D6 | CS | microSD chip select |
+| D7 | alarm | alarm: buzzer BZ1 (12 V, through Q1) and alarm LED D2 |
+| D8 | heat_sw | gas sensor 4 heater, 1.8 V or 5 V, through Q2 and relay K1 |
+| D9 | CD | microSD card detect |
+| D10 | SS | RTC (DS3234) chip select |
+| D11 / D12 / D13 | DI / DO / CLK | SPI to the microSD card and the RTC |
+| A0 | GS4 | gas sensor 4 (U5) |
+| A1 | GS3 | gas sensor 3 (U4) |
+| A2 | GS2 | gas sensor 2 (U3) |
+| A3 | GS1 | gas sensor 1 (U2) |
+| A4 / A5 | I2C_DAT / I2C_CLK | bus I2C |
+| A6 / A7 | Soft_DAT / Soft_CLK | software I2C option for the BME280 and ENS160 (JP1/JP2) |
 
-<div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/Developed_by-UWO--FAST--et--al-orange" alt="Developed by UWO-FAST et al.">
-    <img src="https://img.shields.io/badge/Powered_by-Open_Source-blue" alt="Powered by Open Source">
-  </p>
-</div>
+## Status
+
+- Built: not yet built. The silkscreen title reads `SLC_IAQM`,
+  `R2 11-2026`.
+- Tested: no bench records yet.
+- Known issues:
+  [#5](https://github.com/feastorg/Slice_IAQM/issues/5) (alarm LED
+  resistor R1 is 85 Ω, about 35 mA from a Nano pin),
+  [#9](https://github.com/feastorg/Slice_IAQM/issues/9) (core v1
+  follow-ups: passives, buck values, input parts, I2C connector and silk
+  title).
+
+## Use
+
+Firmware: none yet (`firmware/` holds a placeholder). A sketch must read
+the e-stop (D2 on a Nano) with no internal pull-up, as
+[Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
+requires of a G3 board.
+
+Solder jumpers on the back:
+
+- **JP1 / JP2** put the BME280 and ENS160 on the bus I2C (1-2, bridged by
+  default) or on the software I2C lines A6/A7 (2-3), for a stack where
+  their addresses would conflict on the bus.
+- **JP3** (open by default) ties the BME280's SDO to GND; open, PR1
+  (4.7k to 3.3 V) holds it high. SDO sets the BME280's I2C address.
