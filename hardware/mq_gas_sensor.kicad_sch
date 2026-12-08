@@ -792,6 +792,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-074K7L"
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6401fe46-07ca-48f2-a817-6160aaf362a5")
 		)

@@ -4797,6 +4797,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a3b784e-f93b-46cb-a9d7-1c4d4a914540")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/75fe708d-c1d1-42a2-975d-2c9594463985")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -5439,7 +5450,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.68 90)
 			(layer "F.Fab")
 			(uuid "08fea0e0-f9f9-4d88-bd38-a1a999f95f09")
@@ -5477,6 +5488,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cb200e5-229e-4462-8d35-6437b972baa1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e7cc3cc4-19ed-4f5e-b141-abe0df9e4794/f4b9f369-eb1f-4c95-b79c-fb71973cba8e")
 		(sheetname "BME 280")
 		(sheetfile "bme280.kicad_sch")
@@ -5824,7 +5848,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.68 180)
 			(layer "F.Fab")
 			(uuid "7216c8ae-ef94-4a2e-a128-68d4cf662c5e")
@@ -5862,6 +5886,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9458777-f6d9-49d3-852f-5a9717cd9e41")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e7cc3cc4-19ed-4f5e-b141-abe0df9e4794/c679260c-3c6b-4f6a-b74a-6eedf65e6c2b")
 		(sheetname "BME 280")
 		(sheetfile "bme280.kicad_sch")
@@ -8121,6 +8158,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b60693d5-82d3-4219-890b-9753b0b664a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/4a5bca14-ab29-457f-b2df-de096e91426e")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")
@@ -8287,7 +8338,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22p"
+		(property "Value" "22p 50V C0G"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "c2fe765d-296b-431d-b5de-349555986227")
@@ -8328,6 +8379,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C0805C220J5GACTU"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "664aa135-1a57-4b77-82e9-a4f1c1d6d018")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e694580f-4afe-4f66-ab5c-4cae81fec964/35f9b1a5-49b4-44f5-bab9-d8b859881893")
 		(sheetname "RTC")
 		(sheetfile "rtc.kicad_sch")
@@ -8535,6 +8600,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f076ffc5-9148-4bf7-ad91-6b9a6262fc80")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/4ac9e41f-a249-416f-b60e-a5f5a1860956/6b1435c2-4285-4214-815d-f9d1305b95a3")
 		(sheetname "ENS 160")
 		(sheetfile "ens160.kicad_sch")
@@ -8742,6 +8821,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "44d16c5d-836d-412d-8afd-39cd5da7ca15")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/fe6fce18-dda6-45f5-ac36-63e733626505/980a180e-7e4d-4331-a998-d3ca9c191639")
 		(sheetname "MQ-X_GasSensor3")
 		(sheetfile "mq_gas_sensor.kicad_sch")
@@ -8949,6 +9042,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7647e472-f32e-4f6d-96c2-b0ecdf205501")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e7cc3cc4-19ed-4f5e-b141-abe0df9e4794/41ba5ab6-fd01-4ca4-8b97-99a2623e0604")
 		(sheetname "BME 280")
 		(sheetfile "bme280.kicad_sch")
@@ -9256,6 +9363,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab8c2c9c-958e-49a2-b550-c06dd36dcf1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/cab85a36-8baf-4341-ae39-bf466ad69f78/980a180e-7e4d-4331-a998-d3ca9c191639")
 		(sheetname "MQ-X_GasSensor2")
 		(sheetfile "mq_gas_sensor.kicad_sch")
@@ -9463,6 +9584,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d5e75532-d312-4289-955c-4f0e45456c43")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e7cc3cc4-19ed-4f5e-b141-abe0df9e4794/1e62b2ca-ebaf-4915-82fb-3550f08799d2")
 		(sheetname "BME 280")
 		(sheetfile "bme280.kicad_sch")
@@ -9971,6 +10106,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b787f6b6-85a0-4d8f-a6a4-e861e90c034d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/7229ea3d-d60e-4698-aed4-44f40f7dd2b8")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")
@@ -10401,6 +10550,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b19be7b4-694e-45e3-becf-4b30140bf67a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/1bb0bb97-f830-42a3-b070-d6674ab27db0")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")
@@ -10608,6 +10771,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1E226M160AB"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "93bd4d82-16a5-40ba-a2b1-73da0a014e8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -11187,6 +11364,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5f44873d-5f08-47c5-9398-2844a382c2db")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/268aacf0-fff4-4b55-82e7-cfe6b1e82ea8/980a180e-7e4d-4331-a998-d3ca9c191639")
 		(sheetname "MQ-X_GasSensor1")
 		(sheetfile "mq_gas_sensor.kicad_sch")
@@ -11353,7 +11544,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1u 25V X7R"
 			(at -1.3 1.9 270)
 			(layer "B.Fab")
 			(uuid "8f37ad78-2720-4101-b795-9758eea1a618")
@@ -11394,6 +11585,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ec5661b4-a8d9-42ff-ae4e-5025bde2879e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2f5b6331-fe72-4ecd-809e-6c5537e7b8a8/b92f090e-b84e-4861-93b7-d1751f312d2c")
 		(sheetname "1.8V Regulator")
 		(sheetfile "1V8_reg.kicad_sch")
@@ -11560,7 +11765,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "5babaabf-75f0-4573-a914-882b8402b247")
@@ -11601,6 +11806,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0c1170a0-c1e6-41a4-8084-feef817e175a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/ba9a5418-bd48-4db4-8d86-4f679eccce6f")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")
@@ -11808,6 +12027,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c0fd6c9a-0aa6-44c2-8262-eeef3fced2d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/5a27832e-7305-4a9d-a8d7-5f5a2feca907")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")
@@ -12597,7 +12830,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1u 25V X7R"
 			(at 3.75 -0.4 180)
 			(layer "B.Fab")
 			(uuid "2ac823ef-cedc-4885-831b-e04df2877295")
@@ -12638,6 +12871,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f0f125db-fccd-4492-a29e-cbf30f90e430")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2f5b6331-fe72-4ecd-809e-6c5537e7b8a8/6c0d0696-1c27-4ac7-8efc-3a1d95af5244")
 		(sheetname "1.8V Regulator")
 		(sheetfile "1V8_reg.kicad_sch")
@@ -13085,7 +13332,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1.0u"
+		(property "Value" "1u 25V X7R"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "97ebb843-9507-46ce-ac25-af02a7a727d4")
@@ -13126,6 +13373,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "da10041e-061c-4ae4-9b2d-f903ab6235cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/35557c08-cfe8-4ab4-9db6-7825123f5238")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")
@@ -13342,6 +13603,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0b9a0284-8d46-40e6-967a-343d3eed34ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e03a3130-242f-40fd-a37e-5c533ff3ed06")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -13490,6 +13764,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6bed5db2-967a-4819-aa35-7c4d4985e0bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2f5b6331-fe72-4ecd-809e-6c5537e7b8a8/5f8614d0-4ef6-4653-a32f-4b2a155ad9ef")
 		(sheetname "1.8V Regulator")
 		(sheetfile "1V8_reg.kicad_sch")
@@ -13656,7 +13944,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.85 270)
 			(layer "B.Fab")
 			(uuid "ac0c3f04-71b1-43a1-8c07-cc7695d1f61e")
@@ -13697,6 +13985,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1890d773-9609-4ae4-8a96-8fd9bf79b1b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/95932f8b-8021-4f37-b77d-a73c493b8cd2")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")
@@ -14185,6 +14487,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cda6dbff-aa80-415f-a8bd-3bf82f2cfd19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/134c4f80-1fbc-4764-a894-22f604c6d155/980a180e-7e4d-4331-a998-d3ca9c191639")
 		(sheetname "MQ-X_GasSensor")
 		(sheetfile "mq_gas_sensor.kicad_sch")
@@ -14392,6 +14708,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "52db4b65-2ed5-41b4-b141-09b48a9a30e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14599,6 +14929,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0fc9dac3-9d9f-4152-a08d-81183b2e2544")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e7cc3cc4-19ed-4f5e-b141-abe0df9e4794/9526ce7a-3b80-408a-bb55-a13b0c450491")
 		(sheetname "BME 280")
 		(sheetfile "bme280.kicad_sch")
@@ -14806,6 +15150,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "10d11a99-d368-4c01-b8dd-917155b681af")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/32d4b980-678b-4a51-a970-9fff003bbb30")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14972,7 +15330,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "220R"
 			(at 0 -1.82 180)
 			(layer "B.Fab")
 			(uuid "42123a8c-3b5d-47e3-8a26-3e9bf91c6d51")
@@ -15013,6 +15371,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07220RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4bb139e7-1256-4046-8007-645c80614a7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/4170d394-684c-4a69-b6d7-bae3de0c817a")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -15220,6 +15592,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2758baf5-4b05-4509-a9bf-28f405704835")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/d1ca57be-1f51-4379-b3cf-e81e1f0e1dc9")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -15386,7 +15772,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "d8d6b6da-16d5-4592-827b-d58458dbca9a")
@@ -15427,6 +15813,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9783b07c-7d4c-47ec-8083-8b4184e8e082")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/4ac9e41f-a249-416f-b60e-a5f5a1860956/77dc4ca2-0f0b-41e3-9bd4-04b3c49c3415")
 		(sheetname "ENS 160")
 		(sheetfile "ens160.kicad_sch")
@@ -15634,6 +16034,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "02463d31-4530-46cc-ab5d-5e57c032f1a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e694580f-4afe-4f66-ab5c-4cae81fec964/7fdb6a96-f6dc-4805-9c80-ee9f2c740b1c")
 		(sheetname "RTC")
 		(sheetfile "rtc.kicad_sch")
@@ -16036,6 +16450,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3d617ef4-eb9a-4e31-884e-5501833067d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -16243,6 +16671,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-074K7L"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4254a8bd-0545-444b-bc5d-72a9b60b9477")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e7cc3cc4-19ed-4f5e-b141-abe0df9e4794/2572d922-1d15-4358-9a58-65a5cc0991d1")
 		(sheetname "BME 280")
 		(sheetfile "bme280.kicad_sch")
@@ -16673,6 +17115,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "62403822-692a-4e8d-9f13-1e1c32b9ec3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/05cfffbd-ebdc-4978-9127-37839e3e5895")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -16888,6 +17344,18 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f3477761-12bf-4e9d-8772-daa4a234ea4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/4bfcbb70-4af0-4ef4-90a4-1da7c875bc94")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -16994,7 +17462,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 16V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "348fea60-88f4-43fc-bb66-96f011a0773f")
@@ -17035,6 +17503,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a00e06b9-c27b-47cb-a117-ad42d59633d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/4ac9e41f-a249-416f-b60e-a5f5a1860956/d639b511-d2b5-4ef7-8100-01f74c36a8ed")
 		(sheetname "ENS 160")
 		(sheetfile "ens160.kicad_sch")
@@ -17242,6 +17724,20 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b01853cb-9e90-4d46-b4e6-7b7b04de53b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/aa9de001-57be-438d-986c-720fcbdf25a1")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -17408,7 +17904,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "220R"
 			(at 0 -1.82 180)
 			(layer "B.Fab")
 			(uuid "df1a81fb-09b9-4a25-b228-5bbc41f5e94d")
@@ -17449,6 +17945,20 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0805FR-07220RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dac3ae6c-e104-432a-821f-4fb11d1bd724")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/c5d6cbcd-912f-4770-bd1c-52b3aef7a6ac")
 		(sheetname "Root")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -18094,7 +18604,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1.0u"
+		(property "Value" "1u 25V X7R"
 			(at -1.6745 -1.804 270)
 			(layer "B.Fab")
 			(uuid "825c55f8-5404-4015-82f6-03a8b4c8b177")
@@ -18135,6 +18645,20 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2c6c8758-5abc-4d87-80f5-76c32caeb76d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2b629e9e-b2ad-4a6d-9037-50f0899b6cc2/82197694-ef01-481f-885c-cc9983ae4fd7")
 		(sheetname "uSD Card Module")
 		(sheetfile "usd_card.kicad_sch")

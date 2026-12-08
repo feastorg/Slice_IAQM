@@ -1939,7 +1939,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22p"
+		(property "Value" "22p 50V C0G"
 			(at 96.52 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1973,6 +1973,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 100.33 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C220J5GACTU"
 			(at 100.33 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2137,6 +2148,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 100.33 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
 			(at 100.33 92.71 0)
 			(hide yes)
 			(show_name no)

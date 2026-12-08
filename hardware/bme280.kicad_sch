@@ -1471,6 +1471,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-074K7L"
+			(at 167.64 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5862e0a9-4b91-4e1b-99a4-41a8f79be52e")
 		)
@@ -1543,6 +1554,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 187.96 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-074K7L"
 			(at 187.96 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1635,6 +1657,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-074K7L"
+			(at 156.21 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7395fce5-ffbc-4526-a2eb-a85ab8ab4257")
 		)
@@ -1717,6 +1750,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-074K7L"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "12d6e981-a51d-4c0d-a308-754c4531829d")
 		)
@@ -1744,25 +1788,24 @@
 		(dnp no)
 		(uuid "c679260c-3c6b-4f6a-b74a-6eedf65e6c2b")
 		(property "Reference" "C5"
-			(at 214.4268 85.1916 0)
+			(at 210.058 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 214.4268 87.503 0)
+		(property "Value" "100n 50V X7R"
+			(at 214.376 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -1788,6 +1831,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 212.09 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 212.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2006,25 +2060,24 @@
 		(dnp no)
 		(uuid "f4b9f369-eb1f-4c95-b79c-fb71973cba8e")
 		(property "Reference" "C6"
-			(at 227.1268 85.1916 0)
+			(at 222.758 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 227.1268 87.503 0)
+		(property "Value" "100n 50V X7R"
+			(at 227.076 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -2050,6 +2103,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 224.79 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 224.79 86.36 0)
 			(hide yes)
 			(show_name no)
