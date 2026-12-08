@@ -652,7 +652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Sensor:MQ-6"
+		(property "Footprint" "KMLib_Sensors:MQ-xx_Winsen_6pin"
 			(at 156.21 100.33 0)
 			(hide yes)
 			(show_name no)

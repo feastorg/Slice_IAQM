@@ -4895,12 +4895,12 @@
 			)
 		)
 	)
-	(footprint "Sensor:MQ-6"
+	(footprint "KMLib_Sensors:MQ-xx_Winsen_6pin"
 		(layer "F.Cu")
 		(uuid "490f708b-0afd-4192-81e2-643a62ffbba2")
 		(at 182.78 76.6)
-		(descr "Gas Sensor, 6 pin, https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
-		(tags "gas sensor")
+		(descr "Winsen/Hanwei MQ-xx gas sensor, 6 pins on a 9.5 mm circle, 1.0 mm drill, 19 mm base; pads, courtyard and fab from KiCad Sensor:MQ-6; https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
+		(tags "gas sensor MQ Winsen Hanwei")
 		(property "Reference" "U4"
 			(at 3.5 -5.03 0)
 			(layer "F.SilkS")
@@ -5066,7 +5066,7 @@
 			(uuid "f603afdd-cde4-47c9-bd2e-61f1a4061ae3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Sensor.3dshapes/MQ-6.wrl"
+		(model "${KMLIB_LOCAL}/3dmodels/Sensors.3dshapes/MQ-xx_Winsen_6pin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5648,12 +5648,12 @@
 			)
 		)
 	)
-	(footprint "Sensor:MQ-6"
+	(footprint "KMLib_Sensors:MQ-xx_Winsen_6pin"
 		(layer "F.Cu")
 		(uuid "69840907-5eac-4e78-9788-98da95b9cb95")
 		(at 182.6 115.98)
-		(descr "Gas Sensor, 6 pin, https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
-		(tags "gas sensor")
+		(descr "Winsen/Hanwei MQ-xx gas sensor, 6 pins on a 9.5 mm circle, 1.0 mm drill, 19 mm base; pads, courtyard and fab from KiCad Sensor:MQ-6; https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
+		(tags "gas sensor MQ Winsen Hanwei")
 		(property "Reference" "U2"
 			(at 3.5 -5.03 0)
 			(layer "F.SilkS")
@@ -5819,7 +5819,7 @@
 			(uuid "4ec467f6-0ec3-40fd-93e5-879b49f7ff7b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Sensor.3dshapes/MQ-6.wrl"
+		(model "${KMLIB_LOCAL}/3dmodels/Sensors.3dshapes/MQ-xx_Winsen_6pin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6636,12 +6636,12 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Sensor:MQ-6"
+	(footprint "KMLib_Sensors:MQ-xx_Winsen_6pin"
 		(layer "F.Cu")
 		(uuid "c607390e-ce03-43ee-a8fd-ce9381b4f658")
 		(at 182.64 96.24)
-		(descr "Gas Sensor, 6 pin, https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
-		(tags "gas sensor")
+		(descr "Winsen/Hanwei MQ-xx gas sensor, 6 pins on a 9.5 mm circle, 1.0 mm drill, 19 mm base; pads, courtyard and fab from KiCad Sensor:MQ-6; https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
+		(tags "gas sensor MQ Winsen Hanwei")
 		(property "Reference" "U3"
 			(at 3.5 -5.03 0)
 			(layer "F.SilkS")
@@ -6807,7 +6807,7 @@
 			(uuid "48c9ad04-2297-4133-99f9-c87f57736c29")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Sensor.3dshapes/MQ-6.wrl"
+		(model "${KMLIB_LOCAL}/3dmodels/Sensors.3dshapes/MQ-xx_Winsen_6pin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7366,12 +7366,12 @@
 			)
 		)
 	)
-	(footprint "Sensor:MQ-6"
+	(footprint "KMLib_Sensors:MQ-xx_Winsen_6pin"
 		(layer "F.Cu")
 		(uuid "effe64ca-a2bb-448e-a77c-74a03bac407f")
 		(at 182.79 56.94)
-		(descr "Gas Sensor, 6 pin, https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
-		(tags "gas sensor")
+		(descr "Winsen/Hanwei MQ-xx gas sensor, 6 pins on a 9.5 mm circle, 1.0 mm drill, 19 mm base; pads, courtyard and fab from KiCad Sensor:MQ-6; https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
+		(tags "gas sensor MQ Winsen Hanwei")
 		(property "Reference" "U5"
 			(at 3.5 -5.03 0)
 			(layer "F.SilkS")
@@ -7537,7 +7537,7 @@
 			(uuid "eea9e134-c2a0-4411-a068-f23e3b6bc09f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Sensor.3dshapes/MQ-6.wrl"
+		(model "${KMLIB_LOCAL}/3dmodels/Sensors.3dshapes/MQ-xx_Winsen_6pin.step"
 			(offset
 				(xyz 0 0 0)
 			)
