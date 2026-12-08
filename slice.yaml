@@ -15,6 +15,31 @@ hardware:
     thickness: 1.6mm
   mounting:
     pattern: slice-S-v0
+  exceptions:
+  - item: zones.front_io:J1
+    reason: the 5 V I2C jack sits on the bus-side edge, facing the case wall, so a cable reaches it only with the slice out of the case
+    retire_by: the next board revision puts J1 on the front edge, with the Qwiic block
+    issue: 9
+  - item: zones.front_io:J3
+    reason: the microSD socket sits near the top edge, behind the front opening, so the card is changed with the slice out of the case
+    retire_by: the next board revision puts the card slot at the front edge or drops it
+    issue: 9
+  - item: zones.front_edge:U2
+    reason: the gas sensors stand through the front panel; the case notches each one
+    retire_by: never; the sensors must reach the air outside the case
+    issue: 9
+  - item: zones.front_edge:U3
+    reason: the gas sensors stand through the front panel; the case notches each one
+    retire_by: never; the sensors must reach the air outside the case
+    issue: 9
+  - item: zones.front_edge:U4
+    reason: the gas sensors stand through the front panel; the case notches each one
+    retire_by: never; the sensors must reach the air outside the case
+    issue: 9
+  - item: zones.front_edge:U5
+    reason: the gas sensors stand through the front panel; the case notches each one
+    retire_by: never; the sensors must reach the air outside the case
+    issue: 9
   mcu:
     form_factor: nano
   core: v1

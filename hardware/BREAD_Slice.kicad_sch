@@ -3,7 +3,12 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "66043bca-a260-4915-9fce-8a51d324c687")
-	(paper "A4")
+	(paper "A3")
+	(title_block
+		(title "SLC_IAQM G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x10_Socket"
 			(pin_names
@@ -5244,6 +5249,52 @@
 		)
 	)
 	(rectangle
+		(start 288.29 13.97)
+		(end 350.52 59.69)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bc2c6b41-0a1c-4133-8b83-cca1128e20a6")
+	)
+	(text "J1 is a 5 V I2C port, not Qwiic: it carries +5V and the\nNano's bus I2C lines (I2C_CLK, I2C_DAT) directly, and the\nsilk next to it says so. The fleet Qwiic block (+3V3\nbehind a PCA9306, 4.7k on the 3.3 V side) waits for the\nnext board revision, because it adds parts and moves\ncopper. U8 (TXB0104, uSD sheet) is on the fleet retire\nlist and is replaced in the same revision."
+		(exclude_from_sim no)
+		(at 289.56 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2d2ddfee-5f1a-4ac9-a330-e2a7963548b8")
+	)
+	(text "Build option B (12 V to Nano VIN) cannot power this\nboard. In option B the Nano's regulator feeds every\n5 V load, and the four MQ gas-sensor heaters on +5V\nneed more than it can supply. Build it with the buck."
+		(exclude_from_sim no)
+		(at 289.56 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f2b5beec-e367-4111-8f53-596a8faa448c")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 319.405 56.134 0)
+		(effects
+			(font
+				(size 1.651 1.651)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "3913595a-5c93-4dc8-8f81-3a8ff0e52c15")
+	)
+	(rectangle
 		(start 243.84 116.84)
 		(end 283.21 163.83)
 		(stroke
@@ -5755,7 +5806,7 @@
 		(uuid "9610e894-9ddc-447e-8f6f-f597abe7f19c")
 	)
 	(junction
-		(at 52.07 102.87)
+		(at 57.15 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a27b8d6b-388d-4fda-9b7c-e843567c0aa8")
@@ -6890,7 +6941,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 102.87) (xy 52.07 91.44)
+			(xy 57.15 102.87) (xy 57.15 91.44)
 		)
 		(stroke
 			(width 0)
@@ -7040,7 +7091,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 107.95) (xy 52.07 107.95)
+			(xy 41.91 107.95) (xy 57.15 107.95)
 		)
 		(stroke
 			(width 0)
@@ -7260,7 +7311,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 102.87) (xy 52.07 102.87)
+			(xy 41.91 102.87) (xy 57.15 102.87)
 		)
 		(stroke
 			(width 0)
@@ -9139,7 +9190,7 @@
 	)
 	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
-		(at 276.86 173.99 0)
+		(at 399.86 260.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -9149,7 +9200,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005fe4a934")
 		(property "Reference" "#SYM1"
-			(at 276.86 167.005 0)
+			(at 399.86 254.005 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9160,7 +9211,7 @@
 			)
 		)
 		(property "Value" "Logo_Open_Hardware_Small"
-			(at 276.86 179.705 0)
+			(at 399.86 266.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9171,7 +9222,7 @@
 			)
 		)
 		(property "Footprint" "Symbol:OSHW-Symbol_6.7x6mm_SilkScreen"
-			(at 276.86 173.99 0)
+			(at 399.86 260.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9182,7 +9233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.86 173.99 0)
+			(at 399.86 260.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9193,7 +9244,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 276.86 173.99 0)
+			(at 399.86 260.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9583,7 +9634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 140.462 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -9606,6 +9657,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 142.24 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
 			(at 142.24 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -10467,13 +10529,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 44.45 96.5135 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -10501,6 +10563,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 41.91 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC1206KRX7R9BB104"
 			(at 41.91 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10716,13 +10789,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 16V X5R"
 			(at 44.45 106.6736 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -10750,6 +10823,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 41.91 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
 			(at 41.91 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10883,7 +10967,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "220R"
 			(at 136.144 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10893,7 +10977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 135.89 149.352 90)
 			(hide yes)
 			(show_name no)
@@ -10916,6 +11000,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 135.89 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07220RL"
 			(at 135.89 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -12669,13 +12764,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uH"
+		(property "Value" "4.7uH Isat>=1.4A"
 			(at 43.18 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -12703,6 +12798,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 41.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFE322520FD-4R7M=P2"
 			(at 41.91 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13128,7 +13234,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 52.07 91.44 0)
+		(at 57.15 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13139,7 +13245,7 @@
 		(fields_autoplaced yes)
 		(uuid "b60028a9-7041-4806-9371-125e2269331d")
 		(property "Reference" "#PWR014"
-			(at 52.07 95.25 0)
+			(at 57.15 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13150,7 +13256,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 52.07 86.36 0)
+			(at 57.15 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13160,7 +13266,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 91.44 0)
+			(at 57.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13171,7 +13277,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 91.44 0)
+			(at 57.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13182,7 +13288,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 52.07 91.44 0)
+			(at 57.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13212,7 +13318,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 52.07 105.41 180)
+		(at 57.15 105.41 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13223,7 +13329,7 @@
 		(fields_autoplaced yes)
 		(uuid "bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(property "Reference" "C4"
-			(at 54.61 104.1336 0)
+			(at 59.69 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13233,19 +13339,18 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
-			(at 54.61 106.6736 0)
+		(property "Value" "22u 16V X5R"
+			(at 59.69 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 52.07 105.41 0)
+			(at 57.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13256,7 +13361,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 105.41 0)
+			(at 57.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13267,7 +13372,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 52.07 105.41 0)
+			(at 57.15 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 57.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13319,7 +13435,7 @@
 				)
 			)
 		)
-		(property "Value" "220"
+		(property "Value" "220R"
 			(at 199.898 131.318 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13329,7 +13445,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 199.39 131.572 90)
 			(hide yes)
 			(show_name no)
@@ -13352,6 +13468,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 199.39 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07220RL"
 			(at 199.39 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13721,7 +13848,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 191.262 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -13744,6 +13871,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 193.04 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
 			(at 193.04 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -14063,6 +14201,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 60.96 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -14429,13 +14578,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 25V X5R"
 			(at 25.4 67.3037 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
@@ -14463,6 +14612,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 22.86 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1E226M160AB"
 			(at 22.86 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -15898,6 +16058,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 26.67 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d7e12cfc-b537-48ff-bd9e-849a6fcdbcb3")
 		)
@@ -15967,6 +16138,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 21.59 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 21.59 137.16 0)
 			(hide yes)
 			(show_name no)

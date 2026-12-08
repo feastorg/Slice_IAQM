@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "04342a72-04ed-47aa-ac24-deaef6d20f49")
 	(paper "A4")
+	(title_block
+		(title "SLC_IAQM G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -1071,7 +1076,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 106.172 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -1094,6 +1099,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 107.95 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
 			(at 107.95 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1131,28 +1147,27 @@
 		(dnp no)
 		(uuid "77dc4ca2-0f0b-41e3-9bd4-04b3c49c3415")
 		(property "Reference" "C16"
-			(at 168.148 82.55 0)
+			(at 162.052 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 168.148 85.09 0)
+		(property "Value" "100n 50V X7R"
+			(at 168.402 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 166.0652 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1175,6 +1190,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 165.1 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 165.1 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1362,28 +1388,27 @@
 		(dnp no)
 		(uuid "d639b511-d2b5-4ef7-8100-01f74c36a8ed")
 		(property "Reference" "C8"
-			(at 179.578 82.55 0)
+			(at 173.482 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 179.578 85.09 0)
+		(property "Value" "10u 16V X5R"
+			(at 179.832 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 177.4952 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1406,6 +1431,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 176.53 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 176.53 83.82 0)
 			(hide yes)
 			(show_name no)

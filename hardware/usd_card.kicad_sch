@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "ad7939da-ab7c-46c6-8758-7adf844febb0")
 	(paper "A4")
+	(title_block
+		(title "SLC_IAQM G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -2775,7 +2780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 145.542 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -2798,6 +2803,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 147.32 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 147.32 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2846,7 +2862,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.0u"
+		(property "Value" "1u 25V X7R"
 			(at 118.11 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2857,7 +2873,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 120.9548 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2880,6 +2896,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 121.92 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1E105K085AB"
 			(at 121.92 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2939,7 +2966,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 192.532 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -2962,6 +2989,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 194.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 194.31 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3021,7 +3059,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 203.962 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -3044,6 +3082,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 205.74 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 205.74 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3192,7 +3241,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 134.112 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -3215,6 +3264,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 135.89 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 135.89 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3262,7 +3322,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.0u"
+		(property "Value" "1u 25V X7R"
 			(at 143.51 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3273,7 +3333,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 140.6652 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3296,6 +3356,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 139.7 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1E105K085AB"
 			(at 139.7 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3335,7 +3406,7 @@
 		(fields_autoplaced yes)
 		(uuid "95932f8b-8021-4f37-b77d-a73c493b8cd2")
 		(property "Reference" "C10"
-			(at 90.17 130.8099 0)
+			(at 90.932 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3345,18 +3416,17 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 90.17 133.3499 0)
+		(property "Value" "100n 50V X7R"
+			(at 97.282 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 93.0148 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -3379,6 +3449,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 93.98 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 93.98 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3418,7 +3499,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba9a5418-bd48-4db4-8d86-4f679eccce6f")
 		(property "Reference" "C9"
-			(at 77.47 130.8099 0)
+			(at 78.232 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3428,18 +3509,17 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 77.47 133.3499 0)
+		(property "Value" "100n 50V X7R"
+			(at 84.582 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 80.3148 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -3462,6 +3542,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 81.28 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 81.28 132.08 0)
 			(hide yes)
 			(show_name no)
