@@ -5271,6 +5271,17 @@
 		)
 		(uuid "2d2ddfee-5f1a-4ac9-a330-e2a7963548b8")
 	)
+	(text "Build option B (12 V to Nano VIN) cannot power this\nboard. In option B the Nano's regulator feeds every\n5 V load, and the four MQ gas-sensor heaters on +5V\nneed more than it can supply. Build it with the buck."
+		(exclude_from_sim no)
+		(at 289.56 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f2b5beec-e367-4111-8f53-596a8faa448c")
+	)
 	(text "Notes"
 		(exclude_from_sim no)
 		(at 319.405 56.134 0)
