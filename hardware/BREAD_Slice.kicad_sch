@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "66043bca-a260-4915-9fce-8a51d324c687")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(title "SLC_IAQM G3 r1")
 		(date "2026-12")
@@ -5249,8 +5249,8 @@
 		)
 	)
 	(rectangle
-		(start 177.8 166.37)
-		(end 240.03 194.31)
+		(start 288.29 13.97)
+		(end 350.52 59.69)
 		(stroke
 			(width 0)
 			(type default)
@@ -5262,7 +5262,7 @@
 	)
 	(text "J1 is a 5 V I2C port, not Qwiic: it carries +5V and the\nNano's bus I2C lines (I2C_CLK, I2C_DAT) directly, and the\nsilk next to it says so. The fleet Qwiic block (+3V3\nbehind a PCA9306, 4.7k on the 3.3 V side) waits for the\nnext board revision, because it adds parts and moves\ncopper. U8 (TXB0104, uSD sheet) is on the fleet retire\nlist and is replaced in the same revision."
 		(exclude_from_sim no)
-		(at 179.07 170.18 0)
+		(at 289.56 17.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5273,7 +5273,7 @@
 	)
 	(text "Notes"
 		(exclude_from_sim no)
-		(at 208.915 190.754 0)
+		(at 319.405 56.134 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -9179,7 +9179,7 @@
 	)
 	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
-		(at 276.86 173.99 0)
+		(at 399.86 260.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -9189,7 +9189,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005fe4a934")
 		(property "Reference" "#SYM1"
-			(at 276.86 167.005 0)
+			(at 399.86 254.005 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9200,7 +9200,7 @@
 			)
 		)
 		(property "Value" "Logo_Open_Hardware_Small"
-			(at 276.86 179.705 0)
+			(at 399.86 266.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9211,7 +9211,7 @@
 			)
 		)
 		(property "Footprint" "Symbol:OSHW-Symbol_6.7x6mm_SilkScreen"
-			(at 276.86 173.99 0)
+			(at 399.86 260.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9222,7 +9222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.86 173.99 0)
+			(at 399.86 260.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9233,7 +9233,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 276.86 173.99 0)
+			(at 399.86 260.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
