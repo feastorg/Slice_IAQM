@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "fbe8f5e1-9c2c-4371-b8cc-30f04fafbc8f")
 	(paper "A4")
+	(title_block
+		(title "BREAD Slice / Industrial Air Quality Monitor / SLC_IAQM / 1.8V Regulator")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers

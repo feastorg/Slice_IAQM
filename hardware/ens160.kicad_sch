@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "04342a72-04ed-47aa-ac24-deaef6d20f49")
 	(paper "A4")
+	(title_block
+		(title "BREAD Slice / Industrial Air Quality Monitor / SLC_IAQM / ENS160")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
