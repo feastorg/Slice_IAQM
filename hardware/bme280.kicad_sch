@@ -5,7 +5,7 @@
 	(uuid "06a96619-cd63-420b-9aa9-d67cf751ca95")
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Industrial Air Quality Monitor / SLC_IAQM / BME280")
+		(title "SLC_IAQM G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)

@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Industrial Air Quality Monitor / SLC_IAQM")
+		(title "SLC_IAQM G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 		(comment 4 "AISLER Project ID: HOXGJYZQ")
