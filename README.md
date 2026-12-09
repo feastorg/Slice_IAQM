@@ -11,7 +11,7 @@ for logging, and an alarm buzzer. The sensor choices are listed in
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_IAQM/)
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_IAQM/)
 
 ## Connections
 
