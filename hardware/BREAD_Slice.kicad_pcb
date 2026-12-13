@@ -2441,7 +2441,7 @@
 	(footprint "Symbol:OSHW-Symbol_6.7x6mm_SilkScreen"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005fe4a5c0")
-		(at 126.664 72.236 -90)
+		(at 126.4 72.25 -90)
 		(descr "Open Source Hardware Symbol")
 		(tags "Logo Symbol OSHW")
 		(property "Reference" "Logo1"
@@ -2506,7 +2506,6 @@
 				)
 			)
 		)
-		(sheetfile "BREAD_Slice.kicad_sch")
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
