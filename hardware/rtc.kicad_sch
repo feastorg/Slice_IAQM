@@ -1847,6 +1847,28 @@
 				(justify left top)
 			)
 		)
+		(property "MPN" "DS3234S#"
+			(at 109.22 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 109.22 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "20"
 			(uuid "b147bea6-b370-4b8e-a590-0996043d96ac")
 		)
@@ -1983,7 +2005,18 @@
 				)
 			)
 		)
-		(property "MPN" "C0805C220J5GACTU"
+		(property "MPN" "CL21C220JBANNNC"
+			(at 100.33 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1804"
 			(at 100.33 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2032,7 +2065,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Battery_Cell"
+		(property "Value" "Keystone 3000"
 			(at 196.85 92.1384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2066,6 +2099,28 @@
 			)
 		)
 		(property "Description" "Single-cell battery"
+			(at 193.04 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "3000"
+			(at 193.04 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 193.04 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2158,7 +2213,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0710KL"
+		(property "MPN" "0805W8F1002T5E"
+			(at 100.33 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 100.33 92.71 0)
 			(hide yes)
 			(show_name no)

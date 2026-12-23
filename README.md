@@ -24,6 +24,19 @@ parts, not connectors.
 | BT1 | (none) | coin cell for the RTC (Keystone 3000 holder, 12 mm cell), top edge |
 | J1 | 5V I2C Connector (back) | JST SH, 4 pin: pin 1 GND, 2 +5V, 3 I2C_DAT, 4 I2C_CLK |
 
+## Gas sensors
+
+| Ref | Type | Gas |
+| --- | --- | --- |
+| U2 | Winsen MQ-137 | ammonia |
+| U3 | Winsen MQ-8 | hydrogen |
+| U4 | Winsen MQ-136 | hydrogen sulfide |
+| U5 | Winsen MQ-7 | carbon monoxide, with the switched heater |
+
+U2-U4 are wired alike and take any MQ type with a 5 V heater, such as the
+MQ-4 (methane) or MQ-2 (smoke). All four share one schematic symbol, so its
+MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
+
 ## Nano pin map
 
 | Pin | Net | Purpose |
@@ -47,13 +60,36 @@ parts, not connectors.
 
 ## Status
 
-- Built: not yet built. The silkscreen title reads `SLC_IAQM`,
-  `R2 11-2026`.
+- Built: not yet built. Read the known issues before ordering. The
+  silkscreen title reads "BREAD Slice / Industrial Air / Quality Monitor /
+  SLC_IAQM / G3 r1 12-2026".
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1. Hold J1 while the
+  rail snaps, since the other tab sits in front of its mounting pad next to
+  pin 4.
+- Soldered by hand, front: A1, BT1, BZ1, C5, C6, D1, D3, D4, J2, J3, K1, Q1,
+  Q2, R17 and U2-U7. Back: IC1, U8 and U10. U6 and U7 have their pads
+  underneath and need hot air.
 - Tested: no bench records yet.
 - Known issues:
-  [#9](https://github.com/feastorg/Slice_IAQM/issues/9) (core v1
-  follow-ups: passives, buck values, input parts, I2C connector and silk
-  title).
+  - **D3 is drawn backwards.** Its anode is on +12V and its cathode on the
+    buzzer's switched side, so it shorts +12V to ground through Q1 when the
+    alarm turns on. Solder it with the band toward the round pad (+12V), the
+    opposite of the "K" on the silkscreen.
+  - **+3V3 comes from the Nano's 3V3 pin, which cannot carry its load.** The
+    ENS160 draws 29 mA on average and 79 mA at the start of a measurement, and
+    the MQ-7's heater adds to that through the same 1.8 V regulator. Arduino
+    rates that pin at 50 mA.
+  - **The BME280 and ENS160 share the 5 V bus I2C with no level shifter.** Their
+    lines are pulled up to 3.3 V, below the 3.5 V a 5 V Nano needs to be sure
+    of a HIGH, and both chips are rated for 3.6 V at most: never on a bus pulled
+    up to 5 V.
+  - The ENS160's address pin is wired to its clock line, so its address (0x52
+    or 0x53) depends on that line's level at power-up.
+  - The BME280 and ENS160 sit about 3 mm from the gas sensors' heated bodies, so
+    temperature reads high and humidity low.
+  - [#9](https://github.com/feastorg/Slice_IAQM/issues/9): the buck's input
+    parts, and a 3.3 V I2C connector behind a level translator.
 
 ## Use
 

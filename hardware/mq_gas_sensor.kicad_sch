@@ -685,6 +685,28 @@
 				)
 			)
 		)
+		(property "MPN" "U2 MQ-137; U3 MQ-8; U4 MQ-136; U5 MQ-7"
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd38898c-6eb2-4d13-93bb-bc12f133106a")
 		)
@@ -792,7 +814,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-074K7L"
+		(property "MPN" "0805W8F4701T5E"
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17673"
 			(at 142.24 96.52 0)
 			(hide yes)
 			(show_name no)
