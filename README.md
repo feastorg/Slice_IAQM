@@ -72,10 +72,6 @@ MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
   underneath and need hot air.
 - Tested: no bench records yet.
 - Known issues:
-  - **D3 is drawn backwards.** Its anode is on +12V and its cathode on the
-    buzzer's switched side, so it shorts +12V to ground through Q1 when the
-    alarm turns on. Solder it with the band toward the round pad (+12V), the
-    opposite of the "K" on the silkscreen.
   - **+3V3 comes from the Nano's 3V3 pin, which cannot carry its load.** The
     ENS160 draws 29 mA on average and 79 mA at the start of a measurement, and
     the MQ-7's heater adds to that through the same 1.8 V regulator. Arduino
