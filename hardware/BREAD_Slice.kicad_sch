@@ -5852,10 +5852,6 @@
 		(uuid "612c25bc-087b-44a9-af82-62e0875b9ee5")
 	)
 	(no_connect
-		(at 80.01 41.91)
-		(uuid "84ddf1bb-2823-4ecb-a376-def361ba0c3e")
-	)
-	(no_connect
 		(at 27.94 139.7)
 		(uuid "8e06ba1f-e3ba-4eb9-a10e-887dffd566d6")
 	)
@@ -6798,16 +6794,6 @@
 			(type default)
 		)
 		(uuid "7647a01f-d486-40c7-bbd6-85d1085b49e7")
-	)
-	(wire
-		(pts
-			(xy 80.01 41.91) (xy 90.17 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "777ca596-5216-455b-8660-833c73690f8d")
 	)
 	(wire
 		(pts
@@ -15626,16 +15612,6 @@
 		(pin "MOSI{slash}SDA" input
 			(at 90.17 49.53 180)
 			(uuid "8c3caa51-2734-45d0-affc-09fd7c6f5443")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "MISO{slash}ADDR" input
-			(at 90.17 41.91 180)
-			(uuid "6d7fd510-5b8a-4b19-9182-7ce059a39e57")
 			(effects
 				(font
 					(size 1.27 1.27)

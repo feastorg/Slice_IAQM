@@ -736,7 +736,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 87.63) (xy 110.49 87.63)
+			(xy 109.22 87.63) (xy 110.49 87.63)
 		)
 		(stroke
 			(width 0)
@@ -874,7 +874,7 @@
 		)
 		(uuid "ed318cea-3e74-413f-90a4-a15da88a8ecf")
 	)
-	(label "SCLK{slash}SCL"
+	(label "GND"
 		(at 109.22 87.63 180)
 		(effects
 			(font
@@ -997,17 +997,6 @@
 			(justify right)
 		)
 		(uuid "a7c067b5-2e46-4c07-bc1c-3ea104f2f910")
-	)
-	(hierarchical_label "MISO{slash}ADDR"
-		(shape input)
-		(at 97.79 87.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b384f0f9-9615-4884-80a4-adefca350097")
 	)
 	(hierarchical_label "~{CS}"
 		(shape input)
@@ -1521,5 +1510,16 @@
 				)
 			)
 		)
+	)
+	(text "ADDR is on GND: the I2C address is 0x52."
+		(exclude_from_sim no)
+		(at 85.09 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b9d3dcc9-4c2d-4fa4-a1ee-e2402924f782")
 	)
 )
