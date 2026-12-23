@@ -3966,7 +3966,7 @@
 				)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C2652946"
 			(at 96.52 80.01 0)
 			(hide yes)
 			(show_name no)

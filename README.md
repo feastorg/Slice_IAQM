@@ -68,8 +68,8 @@ MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
   rail snaps, since the other tab sits in front of its mounting pad next to
   pin 4.
 - Soldered by hand, front: A1, BT1, BZ1, C5, C6, D1, D3, D4, J2, J3, K1, Q1,
-  Q2, R17 and U2-U7. Back: IC1, U8 and U10. U6 and U7 have their pads
-  underneath and need hot air.
+  Q2, R17 and U2-U7. JLC places every part on the back. U6 and U7 have their
+  pads underneath and need hot air.
 - Tested: no bench records yet.
 - Known issues:
   - **+3V3 comes from the Nano's 3V3 pin, which cannot carry its load.** The

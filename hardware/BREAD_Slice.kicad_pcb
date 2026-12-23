@@ -11136,7 +11136,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C2652946"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -13048,7 +13048,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C151375"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17638,7 +17638,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "DS3234S#"
+		(property "Value" "DS3234SN#"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -17665,7 +17665,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Maxim DS3234S#, Real Time Clock (RTC), 256B RAM Serial-SPI, 20-Pin SOIC"
+		(property "Description" "Maxim DS3234SN#, Real Time Clock (RTC), 256B RAM Serial-SPI, 20-Pin SOIC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17693,7 +17693,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Mouser Part Number" "700-DS3234S#"
+		(property "Mouser Part Number" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17707,7 +17707,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Analog-Devices-Maxim-Integrated/DS3234S?qs=1eQvB6Dk1vhNRvcRKqeJUg%3D%3D"
+		(property "Mouser Price/Stock" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17735,7 +17735,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Part_Number" "DS3234S#"
+		(property "Manufacturer_Part_Number" "DS3234SN#"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17749,7 +17749,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "DS3234S#"
+		(property "MPN" "DS3234SN#T&R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17763,7 +17763,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C143318"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")

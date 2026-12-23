@@ -1742,7 +1742,7 @@
 				)
 			)
 		)
-		(property "Value" "DS3234S#"
+		(property "Value" "DS3234SN#"
 			(at 127 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1776,7 +1776,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "Maxim DS3234S#, Real Time Clock (RTC), 256B RAM Serial-SPI, 20-Pin SOIC"
+		(property "Description" "Maxim DS3234SN#, Real Time Clock (RTC), 256B RAM Serial-SPI, 20-Pin SOIC"
 			(at 109.22 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1799,7 +1799,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "700-DS3234S#"
+		(property "Mouser Part Number" ""
 			(at 140.97 572.39 0)
 			(hide yes)
 			(show_name no)
@@ -1811,7 +1811,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Analog-Devices-Maxim-Integrated/DS3234S?qs=1eQvB6Dk1vhNRvcRKqeJUg%3D%3D"
+		(property "Mouser Price/Stock" ""
 			(at 140.97 672.39 0)
 			(hide yes)
 			(show_name no)
@@ -1835,7 +1835,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "DS3234S#"
+		(property "Manufacturer_Part_Number" "DS3234SN#"
 			(at 140.97 872.39 0)
 			(hide yes)
 			(show_name no)
@@ -1847,7 +1847,7 @@
 				(justify left top)
 			)
 		)
-		(property "MPN" "DS3234S#"
+		(property "MPN" "DS3234SN#T&R"
 			(at 109.22 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1858,7 +1858,7 @@
 				)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C143318"
 			(at 109.22 77.47 0)
 			(hide yes)
 			(show_name no)
