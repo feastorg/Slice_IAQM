@@ -72,10 +72,6 @@ MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
   pads underneath and need hot air.
 - Tested: no bench records yet.
 - Known issues:
-  - **The BME280 and ENS160 share the 5 V bus I2C with no level shifter.** Their
-    lines are pulled up to 3.3 V, below the 3.5 V a 5 V Nano needs to be sure
-    of a HIGH, and both chips are rated for 3.6 V at most: never on a bus pulled
-    up to 5 V.
   - The BME280 and ENS160 sit about 3 mm from the gas sensors' heated bodies, so
     temperature reads high and humidity low.
   - [#9](https://github.com/feastorg/Slice_IAQM/issues/9): the buck's input
@@ -102,5 +98,10 @@ Solder jumpers on the back:
 - **JP3** (open by default) ties the BME280's SDO to GND; open, PR1
   (4.7k to 3.3 V) holds it high. SDO sets the BME280's I2C address: 0x77 as built, 0x76
   with JP3 closed.
+
+U12 (PCA9306) shifts the sensors' I2C between 5 V and 3.3 V. It sits after
+JP1 and JP2, so both I2C choices pass through it. The board has no pull-ups on
+the 5 V side: the bus controller supplies them, and a sketch that uses A2/A3
+turns on the Nano's internal pull-ups there.
 
 The ENS160's address is fixed at 0x52: its ADDR pin is on GND.
