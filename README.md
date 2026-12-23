@@ -24,6 +24,19 @@ parts, not connectors.
 | BT1 | (none) | coin cell for the RTC (Keystone 3000 holder, 12 mm cell), top edge |
 | J1 | 5V I2C Connector (back) | JST SH, 4 pin: pin 1 GND, 2 +5V, 3 I2C_DAT, 4 I2C_CLK |
 
+## Gas sensors
+
+| Ref | Type | Gas |
+| --- | --- | --- |
+| U2 | Winsen MQ-137 | ammonia |
+| U3 | Winsen MQ-8 | hydrogen |
+| U4 | Winsen MQ-136 | hydrogen sulfide |
+| U5 | Winsen MQ-7 | carbon monoxide, with the switched heater |
+
+U2-U4 are wired alike and take any MQ type with a 5 V heater, such as the
+MQ-4 (methane) or MQ-2 (smoke). All four share one schematic symbol, so its
+MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
+
 ## Nano pin map
 
 | Pin | Net | Purpose |
@@ -47,13 +60,22 @@ parts, not connectors.
 
 ## Status
 
-- Built: not yet built. The silkscreen title reads `SLC_IAQM`,
-  `R2 11-2026`.
+- Built: not yet built. Read the known issues before ordering. The
+  silkscreen title reads "BREAD Slice / Industrial Air / Quality Monitor /
+  SLC_IAQM / G3 r1 12-2026".
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1. Hold J1 while the
+  rail snaps, since the other tab sits in front of its mounting pad next to
+  pin 4.
+- Soldered by hand, front: A1, BT1, BZ1, C5, C6, D1, D3, D4, J2, J3, K1, Q1,
+  Q2, R17 and U2-U7. JLC places every part on the back. U6 and U7 have their
+  pads underneath and need hot air.
 - Tested: no bench records yet.
 - Known issues:
-  [#9](https://github.com/feastorg/Slice_IAQM/issues/9) (core v1
-  follow-ups: passives, buck values, input parts, I2C connector and silk
-  title).
+  - The BME280 and ENS160 sit about 3 mm from the gas sensors' heated bodies, so
+    temperature reads high and humidity low.
+  - [#9](https://github.com/feastorg/Slice_IAQM/issues/9): the buck's input
+    parts, and a 3.3 V I2C connector behind a level translator.
 
 ## Use
 
@@ -74,4 +96,12 @@ Solder jumpers on the back:
   digital-capable; A6 and A7 are analog inputs only on the Nano, so they
   carry gas sensors 1 and 2.
 - **JP3** (open by default) ties the BME280's SDO to GND; open, PR1
-  (4.7k to 3.3 V) holds it high. SDO sets the BME280's I2C address.
+  (4.7k to 3.3 V) holds it high. SDO sets the BME280's I2C address: 0x77 as built, 0x76
+  with JP3 closed.
+
+U12 (PCA9306) shifts the sensors' I2C between 5 V and 3.3 V. It sits after
+JP1 and JP2, so both I2C choices pass through it. The board has no pull-ups on
+the 5 V side: the bus controller supplies them, and a sketch that uses A2/A3
+turns on the Nano's internal pull-ups there.
+
+The ENS160's address is fixed at 0x52: its ADDR pin is on GND.
