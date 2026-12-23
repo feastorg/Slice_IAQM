@@ -1513,7 +1513,7 @@
 	)
 	(text "ADDR is on GND: the I2C address is 0x52."
 		(exclude_from_sim no)
-		(at 85.09 97.79 0)
+		(at 85.09 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)

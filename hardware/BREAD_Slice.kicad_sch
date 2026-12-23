@@ -10651,7 +10651,7 @@
 		(dnp no)
 		(uuid "17296fa2-4cc8-42f2-947b-d78cd5b76f25")
 		(property "Reference" "D3"
-			(at 151.13 134.6201 90)
+			(at 143.51 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10662,7 +10662,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 151.13 132.0801 90)
+			(at 143.51 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17282,7 +17282,7 @@
 		(fields_autoplaced yes)
 		(uuid "7758440d-7dc0-49e5-9d7b-6928864916ae")
 		(property "Reference" "U11"
-			(at 204.47 180.34 0)
+			(at 208.28 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17292,7 +17292,7 @@
 			)
 		)
 		(property "Value" "AP2112K-3.3"
-			(at 208.28 181.61 0)
+			(at 208.28 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17403,7 +17403,7 @@
 			)
 		)
 		(property "Value" "1u 25V X7R"
-			(at 193.548 191.77 0)
+			(at 191.77 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17506,7 +17506,7 @@
 			)
 		)
 		(property "Value" "1u 25V X7R"
-			(at 229.108 191.77 0)
+			(at 213.995 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17774,7 +17774,7 @@
 		)
 		(uuid "6886e48f-4e66-4077-9657-e1aa12b3a389")
 	)
-	(text "U11 feeds the BME280, the ENS160 and U10. U10 passes the ENS160's\n29 mA (79 mA peak) and the MQ-7 heater's low phase, more than the\n50 mA of the Nano's 3V3 pin, which stays open.\nU9 feeds only the microSD card."
+	(text "U11 feeds the BME280, the ENS160 and U10. U10\npasses the ENS160's 29 mA (79 mA peak) and the\nMQ-7 heater's low phase, more than the 50 mA of\nthe Nano's 3V3 pin, which stays open.\nU9 feeds only the microSD card."
 		(exclude_from_sim no)
 		(at 180.34 207.01 0)
 		(effects
@@ -17783,7 +17783,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "645d5885-d4ea-4685-b301-c03c04e7bca4")
+		(uuid "252aa1df-1985-434f-b60d-456e5fd9f663")
 	)
 	(no_connect
 		(at 43.18 129.54)
