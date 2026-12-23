@@ -72,10 +72,6 @@ MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
   pads underneath and need hot air.
 - Tested: no bench records yet.
 - Known issues:
-  - **+3V3 comes from the Nano's 3V3 pin, which cannot carry its load.** The
-    ENS160 draws 29 mA on average and 79 mA at the start of a measurement, and
-    the MQ-7's heater adds to that through the same 1.8 V regulator. Arduino
-    rates that pin at 50 mA.
   - **The BME280 and ENS160 share the 5 V bus I2C with no level shifter.** Their
     lines are pulled up to 3.3 V, below the 3.5 V a 5 V Nano needs to be sure
     of a HIGH, and both chips are rated for 3.6 V at most: never on a bus pulled
