@@ -51,7 +51,7 @@ up: Q4 turns it on at 6 to 8.5 V. **On USB alone the gas sensors are off**,
 except the MQ-7's low phase, about 44 mA, if the sketch sets D8 HIGH. So the Nano's
 USB supply is not overloaded; the BME280, the ENS160, the clock and the card still
 work. **The buzzer is faint or silent on USB alone:** it needs 8 to 16 V, and only about
-4.3 V reaches it. A sketch cannot switch the heaters and has no input that
+4 V reaches it. A sketch cannot switch the heaters and has no input that
 tells it they are off. At 0.94 A up to 0.12 V is lost between U1 and
 the heaters (calculated): 0.06 V in Q3, about 0.035 V in the 5 V copper and 0.025 V in
 the ground return. They see about 4.83 V at worst and 4.9 V typically. Whether the
@@ -117,12 +117,15 @@ the times are in the sensor maker's sheet.
   - The BME280 and ENS160 sit beside the bus socket, about 40 mm from the gas
     sensors and 30 mm from the buck. The heaters' 3 to 5 W still warm the
     case, so temperature reads somewhat high and humidity low.
-  - U1 passes the USB's 5 V back onto the +12V net (about 4.3 V). Unplug the slice
-    from a Loaf that has no power before connecting USB.
   - [#9](https://github.com/feastorg/Slice_IAQM/issues/9): the buck's input
     parts, and a 3.3 V I2C connector behind a level translator.
 
 ## Use
+
+The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at about 6.7 V (7.4 V at
+most), so it stays off while only USB feeds the Slice. USB still puts about 4 V on the bus of an
+unpowered Loaf: do not plug USB into a Slice there. Unplug it before you switch the Loaf off: other
+Slices may lack this protection.
 
 Firmware: none yet (`firmware/` holds a placeholder).
 
