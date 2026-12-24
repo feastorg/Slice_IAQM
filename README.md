@@ -1,12 +1,19 @@
 # Industrial Air Quality Monitor (IAQM)
 
 IAQM monitors air quality and raises an alarm. It carries four MQ-series
-analog gas sensors (U2-U5; the fourth, U5, is drawn as an MQ-7 with a
-heater switched between 1.8 V and 5 V), a Bosch BME280 for temperature,
+analog gas sensors (U2-U5; the fourth, U5, is an MQ-7 with a heater
+switched between 1.44 V and 5 V), a Bosch BME280 for temperature,
 humidity and pressure, a ScioSense ENS160 for TVOC, eCO2 and AQI, a
 DS3234 real-time clock with a coin cell, a level-shifted microSD card
 for logging, and an alarm buzzer. The sensor choices are listed in
 [`hardware/README.md`](hardware/README.md).
+
+**Do not order this board yet.** The makers' sheets for the MQ sensors and the
+DS3234 have not been read against it: see [Status](#status).
+
+**It is not a safety device.** A sensor that is missing, cold or broken reads
+near 0 V, the same as clean air. Never rely on it to warn people of carbon
+monoxide, hydrogen sulfide or any other gas.
 
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
@@ -21,21 +28,40 @@ parts, not connectors.
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J3 | (none) | microSD card slot, top edge, through the TXB0104 level shifter (U8) |
-| BT1 | (none) | coin cell for the RTC (Keystone 3000 holder, 12 mm cell), top edge |
-| J1 | 5V I2C Connector (back) | JST SH, 4 pin: pin 1 GND, 2 +5V, 3 I2C_DAT, 4 I2C_CLK |
+| BT1 | CELL + UP | coin cell for the RTC (Keystone 3000 holder, 12 mm cell), top edge, + side up |
+| J1 | 5V I2C not Qwiic (back) | JST SH, 4 pin: pin 1 GND, 2 +5V, 3 I2C_DAT, 4 I2C_CLK |
 
 ## Gas sensors
 
-| Ref | Type | Gas |
+| Ref and label | Type | Gas |
 | --- | --- | --- |
-| U2 | Winsen MQ-137 | ammonia |
-| U3 | Winsen MQ-8 | hydrogen |
-| U4 | Winsen MQ-136 | hydrogen sulfide |
-| U5 | Winsen MQ-7 | carbon monoxide, with the switched heater |
+| U2 MQ-137 NH3 | Winsen MQ-137 | ammonia |
+| U3 MQ-8 H2 | Winsen MQ-8 | hydrogen |
+| U4 MQ-136 H2S | Winsen MQ-136 | hydrogen sulfide |
+| U5 MQ-7 CO | Winsen MQ-7 | carbon monoxide, with the switched heater |
 
 U2-U4 are wired alike and take any MQ type with a 5 V heater, such as the
 MQ-4 (methane) or MQ-2 (smoke). All four share one schematic symbol, so its
-MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
+MPN field lists the four types. Each has a 4.7k load resistor (R6-R9); I have
+not checked that value for any of them, least of all the MQ-137.
+
+**Heater supply.** The four heaters take up to about 0.94 A at 5 V, some 0.5 A
+from the Loaf's 12 V. Q3 connects their supply (+5VH) only while the 12 V is
+up: Q4 turns it on at 6 to 8.5 V. **On USB alone the gas sensors are off**, so
+the Nano's USB supply is not overloaded; the BME280, the ENS160, the clock and
+the card still work. A sketch cannot switch the heaters and has no input that
+tells it they are off. Q3 and the copper drop at most about 0.09 V at 0.94 A
+(calculated), below the 4.95 to 5.05 V of U1.
+
+**MQ-7 heater.** Relay K1 chooses the voltage. With D8 LOW, and at reset, the
+heater gets 5 V; with D8 HIGH it gets the low phase from the 1.8 V rail through
+R20. R20 is 8.2 ohm, which leaves 1.44 V on a 33 ohm heater and wastes about
+20 mW. For another heater, R20 = R_heater x (1.8 / V_low - 1), 0805. A shorted
+heater puts 0.4 W into R20, which is a 0.125 W part: replace R20 after such a
+fault.
+
+Let the heaters warm up before trusting a reading, and longer after storage;
+the times are in the sensor maker's sheet.
 
 ## Nano pin map
 
@@ -47,8 +73,8 @@ MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
 | D5 | LED | WS2812B status LED |
 | D6 | CS | microSD chip select |
 | D7 | alarm | alarm buzzer BZ1 (12 V, through Q1); the alarm light is D1, set by firmware |
-| D8 | heat_sw | gas sensor 4 heater, 1.8 V or 5 V, through Q2 and relay K1 |
-| D9 | CD | microSD card detect |
+| D8 | heat_sw | gas sensor 4 heater through Q2 and relay K1: LOW = 5 V, HIGH = 1.44 V |
+| D9 | CD | microSD card detect, LOW = card in |
 | D10 | SS | RTC (DS3234) chip select |
 | D11 / D12 / D13 | DI / DO / CLK | SPI to the microSD card and the RTC |
 | A0 | GS4 | gas sensor 4 (U5) |
@@ -60,7 +86,7 @@ MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
 
 ## Status
 
-- Built: not yet built. Read the known issues before ordering. The
+- Built: not yet built, and not to be ordered until the sheets below are read. The
   silkscreen title reads "BREAD Slice / Industrial Air / Quality Monitor /
   SLC_IAQM / G3 r1 12-2026".
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
@@ -72,8 +98,16 @@ MPN field lists the four types. Each has a 4.7k load resistor (R6-R9).
   pads underneath and need hot air.
 - Tested: no bench records yet.
 - Known issues:
-  - The BME280 and ENS160 sit about 3 mm from the gas sensors' heated bodies, so
-    temperature reads high and humidity low.
+  - These values rest on sheets I have not read. Winsen's for the MQ-7, MQ-8,
+    MQ-136 and MQ-137: the MQ-7's low heater voltage (1.4 or 1.5 V) and heater
+    resistance (33 ohm), so R20; the heater currents; the load resistors R6-R9;
+    the pinout and pin circle; the warm-up times. The DS3234's: C13 (100 nF on
+    its supply), R15 and the pins tied to GND.
+  - The BME280 and ENS160 sit beside the bus socket, about 40 mm from the gas
+    sensors and 30 mm from the buck. The heaters' 3 to 5 W still warm the
+    case, so temperature reads somewhat high and humidity low.
+  - U1 passes the USB's 5 V back onto the +12V net (about 4.3 V). Unplug the slice
+    from a Loaf that has no power before connecting USB.
   - [#9](https://github.com/feastorg/Slice_IAQM/issues/9): the buck's input
     parts, and a 3.3 V I2C connector behind a level translator.
 
@@ -92,7 +126,9 @@ Solder jumpers on the back:
 
 - **JP1 / JP2** put the BME280 and ENS160 on the bus I2C (1-2, bridged by
   default) or on the software I2C lines A2/A3 (2-3), for a stack where
-  their addresses would conflict on the bus. A2 and A3 are
+  their addresses would conflict on the bus. Set both to 2-3 when this
+  Nano reads the sensors: in 1-2 they answer the Loaf's controller, and the
+  Nano is a target on the same bus. A2 and A3 are
   digital-capable; A6 and A7 are analog inputs only on the Nano, so they
   carry gas sensors 1 and 2.
 - **JP3** (open by default) ties the BME280's SDO to GND; open, PR1

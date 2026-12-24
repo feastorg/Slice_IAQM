@@ -1961,7 +1961,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22p 50V C0G"
+		(property "Value" "100n 50V X7R"
 			(at 96.52 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2005,7 +2005,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21C220JBANNNC"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 100.33 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2016,7 +2016,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1804"
+		(property "LCSC" "C49678"
 			(at 100.33 105.41 0)
 			(hide yes)
 			(show_name no)
