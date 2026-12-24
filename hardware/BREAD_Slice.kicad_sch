@@ -11654,7 +11654,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
+		(property "Footprint" "KMLib_IC_THT:TO-220-3_Horizontal_TabDown_D1.3mm"
 			(at 214.63 135.255 0)
 			(hide yes)
 			(show_name no)
@@ -13048,7 +13048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
+		(property "Footprint" "KMLib_IC_THT:TO-220-3_Horizontal_TabDown_D1.3mm"
 			(at 156.21 153.035 0)
 			(hide yes)
 			(show_name no)
