@@ -47,11 +47,14 @@ not checked that value for any of them, least of all the MQ-137.
 
 **Heater supply.** The four heaters take up to about 0.94 A at 5 V, some 0.5 A
 from the Loaf's 12 V. Q3 connects their supply (+5VH) only while the 12 V is
-up: Q4 turns it on at 6 to 8.5 V. **On USB alone the gas sensors are off**, so
-the Nano's USB supply is not overloaded; the BME280, the ENS160, the clock and
-the card still work. A sketch cannot switch the heaters and has no input that
-tells it they are off. Q3 and the copper drop at most about 0.09 V at 0.94 A
-(calculated), below the 4.95 to 5.05 V of U1.
+up: Q4 turns it on at 6 to 8.5 V. **On USB alone the gas sensors are off**,
+except the MQ-7's low phase, about 44 mA, if the sketch sets D8 HIGH. So the Nano's
+USB supply is not overloaded; the BME280, the ENS160, the clock and the card still
+work. A sketch cannot switch the heaters and has no input that
+tells it they are off. At 0.94 A up to 0.12 V is lost between U1 and
+the heaters (calculated): 0.06 V in Q3, about 0.035 V in the 5 V copper and 0.025 V in
+the ground return. They see about 4.83 V at worst and 4.9 V typically. Whether the
+sensors accept that is one more thing to check in Winsen's sheets.
 
 **MQ-7 heater.** Relay K1 chooses the voltage. With D8 LOW, and at reset, the
 heater gets 5 V; with D8 HIGH it gets the low phase from the 1.8 V rail through
@@ -100,7 +103,8 @@ the times are in the sensor maker's sheet.
 - Known issues:
   - These values rest on sheets I have not read. Winsen's for the MQ-7, MQ-8,
     MQ-136 and MQ-137: the MQ-7's low heater voltage (1.4 or 1.5 V) and heater
-    resistance (33 ohm), so R20; the heater currents; the load resistors R6-R9;
+    resistance (33 ohm), so R20; the heater currents and
+    how far below 5 V a heater may run; the load resistors R6-R9;
     the pinout and pin circle; the warm-up times. The DS3234's: C13 (100 nF on
     its supply), R15 and the pins tied to GND.
   - The BME280 and ENS160 sit beside the bus socket, about 40 mm from the gas
