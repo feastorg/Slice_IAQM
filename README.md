@@ -71,7 +71,7 @@ the times are in the sensor maker's sheet.
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | (E-stop) | E-stop input, LOW = stop: bus E_STOP through R17 (1k), 100k pull-down R18 |
+| D2 | (E-stop) | E-stop input, LOW = stop, through the buffer U13 |
 | D3 | INT | bus INT |
 | D4 | SYNC | bus SYNC |
 | D5 | LED | WS2812B status LED |
@@ -98,7 +98,7 @@ the times are in the sensor maker's sheet.
   rail snaps, since the other tab sits in front of its mounting pad next to
   pin 4.
 - Soldered by hand, front: A1, BT1, BZ1, C5, C6, D1, D3, D4, J2, J3, K1, Q1,
-  Q2, R17 and U2-U7. JLC places every part on the back. U6 and U7 have their
+  Q2 and U2-U7. JLC places every part on the back. U6 and U7 have their
   pads underneath and need hot air.
 - **No screws through Q1 and Q2:** solder them only. Their metal tabs carry the
   switched side of the buzzer and of relay K1, and on the back the ground copper
@@ -129,9 +129,9 @@ Slices may lack this protection.
 
 Firmware: none yet (`firmware/` holds a placeholder).
 
-**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: one
-Slice that drives it high keeps every Slice running. Do not run example sketches that use
-pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: U13 keeps
+such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
+Do not run example sketches that use pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
 ([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
 
 The alarm is the buzzer plus the status LED. D7 high sounds BZ1, and a
