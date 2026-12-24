@@ -102,7 +102,8 @@ the times are in the sensor maker's sheet.
   pads underneath and need hot air.
 - **No screws through Q1 and Q2:** solder them only. Their metal tabs carry the
   switched side of the buzzer and of relay K1, and on the back the ground copper
-  starts 2.25 mm from the hole's centre, under a screw's head. If a screw joins them, Q1
+  starts 2.25 mm from the hole's centre, under a screw's head; at Q2 the SPI track DO is
+  almost as close. If a screw joins them, Q1
   sounds the buzzer all the time. Q2 holds K1 on, so U5's heater stays at 1.44 V and the
   CO reading is wrong with no error.
 - Tested: no bench records yet.
