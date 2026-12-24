@@ -48,6 +48,7 @@ hardware:
     Q1: 4.83
     Q2: 4.83
     U7: 0.9
+    BZ1: 14.5 # 14.0 +/-0.5 (Same Sky CX-1612C); the 3D model is a 7.6 mm buzzer
 interfaces:
   host:
     address_default: null
