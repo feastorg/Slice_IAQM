@@ -50,7 +50,8 @@ from the Loaf's 12 V. Q3 connects their supply (+5VH) only while the 12 V is
 up: Q4 turns it on at 6 to 8.5 V. **On USB alone the gas sensors are off**,
 except the MQ-7's low phase, about 44 mA, if the sketch sets D8 HIGH. So the Nano's
 USB supply is not overloaded; the BME280, the ENS160, the clock and the card still
-work. A sketch cannot switch the heaters and has no input that
+work. **The buzzer is faint or silent on USB alone:** it needs 8 to 16 V, and only about
+4.3 V reaches it. A sketch cannot switch the heaters and has no input that
 tells it they are off. At 0.94 A up to 0.12 V is lost between U1 and
 the heaters (calculated): 0.06 V in Q3, about 0.035 V in the 5 V copper and 0.025 V in
 the ground return. They see about 4.83 V at worst and 4.9 V typically. Whether the
@@ -99,6 +100,12 @@ the times are in the sensor maker's sheet.
 - Soldered by hand, front: A1, BT1, BZ1, C5, C6, D1, D3, D4, J2, J3, K1, Q1,
   Q2, R17 and U2-U7. JLC places every part on the back. U6 and U7 have their
   pads underneath and need hot air.
+- **No screws through Q1 and Q2:** solder them only. Their metal tabs carry the
+  switched side of the buzzer and of relay K1, and on the back the ground copper
+  starts 2.25 mm from the hole's centre, under a screw's head; at Q2 the SPI track DO is
+  almost as close. If a screw joins them, Q1
+  sounds the buzzer all the time. Q2 holds K1 on, so U5's heater stays at 1.44 V and the
+  CO reading is wrong with no error.
 - Tested: no bench records yet.
 - Known issues:
   - These values rest on sheets I have not read. Winsen's for the MQ-7, MQ-8,
