@@ -114,6 +114,10 @@ the times are in the sensor maker's sheet.
     how far below 5 V a heater may run; the load resistors R6-R9;
     the pinout and pin circle; the warm-up times. The DS3234's: C13 (100 nF on
     its supply), R15 and the pins tied to GND.
+  - U2-U5's holes are 1.2 mm. Their pins are 1.0 mm round in the 3D model; I have not
+    read Winsen's figure. At JLC's tolerance a 1.0 mm hole can come out at 0.92 mm.
+  - Q1's and Q2's lead holes are 1.3 mm: Infineon allows a lead of 1.01 x 0.61 mm, which
+    is 1.18 mm across its corners.
   - The BME280 and ENS160 sit beside the bus socket, about 40 mm from the gas
     sensors and 30 mm from the buck. The heaters' 3 to 5 W still warm the
     case, so temperature reads somewhat high and humidity low.
