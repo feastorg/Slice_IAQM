@@ -73,10 +73,26 @@ What the makers' sheets ask for, and what the board gives:
   The footprint agrees. Solder by hand, 250 °C and under 3 s a pin (Winsen).
 
 **Heater supply.** The four heaters take at most 0.75 A, about 0.35 A from the
-Loaf's 12 V. R27 and R28 make U1 hold +5V at 5.04 V (4.99 to 5.09 V), because up
-to 0.08 V is lost on the way: 0.03 V in Q3 and Q5, 0.03 V in the copper and, for
-U5, 0.02 V in relay K1. **If R27 is open or missing, +5V can rise far above 5 V and
-destroy the Nano:** check it before the first power-up
+Loaf's 12 V. R27 to R30 make U1 hold +5V at 5.05 V (5.00 to 5.10 V), because up
+to 0.08 V is lost on the way: 0.03 V in Q3 and Q5, 0.04 V in the copper and, for
+U5, 0.02 V in relay K1.
+
+R27 and R29 stand in parallel and R28 and R30 in series, so that no single one of
+them can let +5V run away:
+
+| Fault | +5V |
+| --- | --- |
+| none | 5.00 to 5.10 V |
+| R27 or R29 open, or R28 or R30 shorted | 5.04 to 5.15 V |
+| R27 or R29 shorted, or R28 or R30 open | 4.95 to 5.05 V |
+
+With little load add up to 0.05 V. At 5.20 V every part on +5V is still inside its
+limits: the LED D1 has the lowest, 5.3 V. I have not read the DS3234's. In the second
+row the heaters may see up to 5.14 V, just above what their sheets allow, and in the
+third 4.87 V at worst.
+
+**Not covered:** an open joint at U1's pin 1, or a solder bridge from that pin's net
+to GND. +5V can then rise far above 5 V. Check with a meter before the first power-up
 ([testing](docs/testing.md#first-power-up)).
 
 The Nano measures against its own 5 V, and the sensors run from nearly the same

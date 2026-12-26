@@ -20592,7 +20592,7 @@
 				)
 			)
 		)
-		(property "Description" "Raises +5V by 0.8 % above the regulator fixed 5 V"
+		(property "Description" "Feedback of the 5 V buck: raises +5V by 0.9 %"
 			(at 195.58 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -20642,7 +20642,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 207.01 251.46 90)
+		(at 195.58 243.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20650,9 +20650,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a6833e56-b683-511c-a489-b3343d7b645e")
-		(property "Reference" "R28"
-			(at 207.01 249.428 90)
+		(uuid "f2905d43-3653-5377-a143-39c0711f9b68")
+		(property "Reference" "R29"
+			(at 195.58 241.808 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20661,8 +20661,8 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 207.01 253.492 90)
+		(property "Value" "8.2R 1%"
+			(at 195.58 245.872 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20672,7 +20672,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 207.01 251.46 0)
+			(at 195.58 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20683,7 +20683,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 251.46 0)
+			(at 195.58 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20693,8 +20693,8 @@
 				)
 			)
 		)
-		(property "Description" "Raises +5V by 0.8 % above the regulator fixed 5 V"
-			(at 207.01 251.46 0)
+		(property "Description" "Feedback of the 5 V buck: raises +5V by 0.9 %"
+			(at 195.58 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20704,8 +20704,8 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1001T5E"
-			(at 207.01 251.46 0)
+		(property "MPN" "0805W8F820KT5E"
+			(at 195.58 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20715,8 +20715,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C17513"
-			(at 207.01 251.46 0)
+		(property "LCSC" "C17830"
+			(at 195.58 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20727,15 +20727,217 @@
 			)
 		)
 		(pin "1"
-			(uuid "d7465a10-0e0a-58bd-b269-69cdf643c96c")
+			(uuid "5434175c-49df-595f-bd7d-2a56d8556ae8")
 		)
 		(pin "2"
-			(uuid "9b6577f0-cf4b-5e92-a3d0-06963fda80a3")
+			(uuid "1a4fa68b-b173-546b-8387-5b3e01ad2f1d")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 208.28 251.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "111442c6-0ce5-5d4b-b955-326390a46958")
+		(property "Reference" "R28"
+			(at 208.28 249.428 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "220R"
+			(at 208.28 253.492 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 208.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Feedback of the 5 V buck: raises +5V by 0.9 %"
+			(at 208.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2200T5E"
+			(at 208.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17557"
+			(at 208.28 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92b32d56-c61b-595a-933b-1198e055dfe3")
+		)
+		(pin "2"
+			(uuid "aba2b782-98c0-5aa4-af37-cd47ae1dc780")
 		)
 		(instances
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687"
 					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 220.98 251.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "75fd9997-d4b6-5fd3-bcdb-b9e4cfc71e6a")
+		(property "Reference" "R30"
+			(at 220.98 249.428 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "220R"
+			(at 220.98 253.492 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 220.98 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Feedback of the 5 V buck: raises +5V by 0.9 %"
+			(at 220.98 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2200T5E"
+			(at 220.98 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17557"
+			(at 220.98 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a436d650-13cb-57bd-b089-7089f85e23a1")
+		)
+		(pin "2"
+			(uuid "c3923eb4-45f0-5304-b684-a78da3b45fa0")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -20752,7 +20954,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e57e9786-a841-5942-9721-b58f214fbb9a")
+		(uuid "16c97d29-7877-5122-b802-d88b7ce7181b")
 		(property "Reference" "Q5"
 			(at 259.08 252.73 0)
 			(show_name no)
@@ -20831,13 +21033,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf27f08a-169e-51ca-ae36-ba4101202762")
+			(uuid "ca04e463-12e7-5bce-91dc-4c1732c69430")
 		)
 		(pin "2"
-			(uuid "a143d000-aeab-55cd-8416-f4928906fabe")
+			(uuid "9c8fd4a5-023e-50cd-a0ed-328f55d58f49")
 		)
 		(pin "3"
-			(uuid "5405254c-bd53-5dd6-a647-0a611d5bbfb0")
+			(uuid "9502f6ea-8e3e-5053-a34b-9b18e9f6ab76")
 		)
 		(instances
 			(project "BREAD_Slice"
@@ -20850,7 +21052,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 191.77 251.46 0)
+		(at 191.77 243.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20859,9 +21061,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "278a3ae0-f178-5196-95e1-96551faf4a3d")
+		(uuid "c3ccf1a0-2d91-5ac6-bf64-b525c41edd4c")
 		(property "Reference" "#PWR054"
-			(at 191.77 255.27 0)
+			(at 191.77 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20872,7 +21074,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 191.77 246.38 0)
+			(at 191.77 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20882,7 +21084,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 251.46 0)
+			(at 191.77 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20893,7 +21095,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 251.46 0)
+			(at 191.77 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20904,7 +21106,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 251.46 0)
+			(at 191.77 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20915,7 +21117,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3eda943f-d5ad-5885-bb13-956a3ff9c36f")
+			(uuid "dcde7d90-48fc-52fd-859c-0b65d91fc7dd")
 		)
 		(instances
 			(project "BREAD_Slice"
@@ -20934,7 +21136,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 210.82 251.46 0)
+		(at 224.79 251.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20942,9 +21144,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "aef15835-3916-5961-9b22-3360e84fbcad")
+		(uuid "626f1b4b-5850-55b7-b349-50976bb8a67c")
 		(property "Reference" "#PWR055"
-			(at 210.82 257.81 0)
+			(at 224.79 257.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20955,7 +21157,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 212.6 253.36 0)
+			(at 226.57 253.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20966,7 +21168,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 251.46 0)
+			(at 224.79 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20977,7 +21179,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 251.46 0)
+			(at 224.79 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20988,7 +21190,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 210.82 251.46 0)
+			(at 224.79 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20999,7 +21201,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2fd9991-caad-58c0-a62f-d7cd0931f5d6")
+			(uuid "fd04d78c-640e-5a97-aecc-9d3cde8c02d8")
 		)
 		(instances
 			(project "BREAD_Slice"
@@ -21021,7 +21223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fcfbdac2-95fa-518f-8a3a-3d727c6cdafd")
+		(uuid "75a09b39-8312-568c-add1-8f51131524c3")
 		(property "Reference" "#PWR056"
 			(at 256.54 252.73 0)
 			(hide yes)
@@ -21077,7 +21279,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2f063b38-52e3-5287-8135-22b89415b496")
+			(uuid "e2cfaa49-80fd-5e00-974f-4a7dad56cdab")
 		)
 		(instances
 			(project "BREAD_Slice"
@@ -21104,7 +21306,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fcdbf4c7-ae8f-581a-b09e-fcf4b19de760")
+		(uuid "52e4abc3-e917-569e-b747-cb3ddfee7e9b")
 		(property "Reference" "#PWR057"
 			(at 271.78 262.89 0)
 			(hide yes)
@@ -21160,7 +21362,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c7572351-5acd-5948-aac4-85f1ddc13273")
+			(uuid "18f2aa83-ce4f-58ed-a6e3-61b3069889ac")
 		)
 		(instances
 			(project "BREAD_Slice"
@@ -21173,13 +21375,13 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 251.46) (xy 203.2 251.46)
+			(xy 199.39 251.46) (xy 204.47 251.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "640d2740-5147-5dc4-8d53-c2e584b3b35a")
+		(uuid "05b060e9-170b-5a0e-97d2-abd65ab69447")
 	)
 	(label "VFB"
 		(at 199.39 251.46 0)
@@ -21189,7 +21391,47 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3df375b4-7dfe-5227-939f-892baa4af99b")
+		(uuid "83cb7ba3-4c38-5755-9e23-1181d2698e2d")
+	)
+	(wire
+		(pts
+			(xy 191.77 243.84) (xy 191.77 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "759baf2b-ab37-569c-9856-7254508a21d6")
+	)
+	(wire
+		(pts
+			(xy 199.39 243.84) (xy 199.39 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07fd5de5-8d37-547a-8315-8ed1bb8a5307")
+	)
+	(wire
+		(pts
+			(xy 212.09 251.46) (xy 217.17 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71165e7e-3a72-5ef3-88b3-63f51978a2b7")
+	)
+	(label "VFB_LOW"
+		(at 212.09 251.46 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "247b5025-6f55-5310-b2cb-dad184e452fe")
 	)
 	(wire
 		(pts
@@ -21199,7 +21441,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9b71bc7a-6364-571f-8f9b-a1e77901aef7")
+		(uuid "e48d1768-509e-5b3c-b31f-83d74d2df007")
 	)
 	(label "HEAT_GATE"
 		(at 236.22 254 0)
@@ -21209,7 +21451,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "21a6d1c8-c37d-5dcf-aedb-0a5a775367dd")
+		(uuid "25f3d8e7-2d32-519a-8d1d-674c1ad4b1b8")
 	)
 	(wire
 		(pts
@@ -21219,7 +21461,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "82789161-7fc4-508c-84c8-03449657660d")
+		(uuid "800f922c-cd8b-58c7-a76f-981f1904ba80")
 	)
 	(label "VFB"
 		(at 39.37 102.87 270)
@@ -21229,18 +21471,18 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "1e4d77cf-a7d4-53c2-906d-e5a86589600c")
+		(uuid "3dce9010-1ff3-5733-825b-5477f00295fb")
 	)
-	(text "R27 and R28 set +5V to 5.04 V (4.99 to 5.09 V).\nThe gas sensors want 5.0 V +-0.1 V. Q3, Q5, K1 and\nthe copper lose up to 0.08 V of it.\nU1 holds VFB at 5 V: with R27 open or missing,\n+5V can rise far above 5 V."
+	(text "R27 to R30 set +5V to 5.05 V (5.00 to 5.10 V).\nThe gas sensors want 5.0 V +-0.1 V. Q3, Q5, K1 and\nthe copper lose up to 0.08 V of it.\nR27 and R29 are in parallel, R28 and R30 in\nseries: with any one of them open or shorted,\n+5V stays at 5.15 V or less. U1 holds VFB at\n5 V: never short VFB to GND."
 		(exclude_from_sim no)
-		(at 181.61 259.08 0)
+		(at 181.61 257.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
-		(uuid "c952cde4-1d47-5055-ad96-41939bd24c1b")
+		(uuid "2dc99e54-943a-5ebd-b0b8-bd3644e77b05")
 	)
 	(text "Q5 stands in parallel with Q3 (Heater\nSupply Switch) and halves its loss."
 		(exclude_from_sim no)
@@ -21251,7 +21493,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "3aa5a52e-935f-58a7-a3cf-22a63ffe32b9")
+		(uuid "3bbb52f8-e3b9-52f0-bab1-00337668d768")
 	)
 	(text "Heater Voltage"
 		(exclude_from_sim no)
@@ -21263,7 +21505,7 @@
 				(bold yes)
 			)
 		)
-		(uuid "3cd35840-bb6e-542d-92fe-75fd38836213")
+		(uuid "393a3f5b-c289-5ebd-b32b-73963c244873")
 	)
 	(rectangle
 		(start 177.8 236.22)
@@ -21275,7 +21517,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "8f9bfbe4-ac46-5730-ae0e-465f995a1acb")
+		(uuid "76791124-466b-5100-9ad0-84d94117d063")
 	)
 	(sheet_instances
 		(path "/"

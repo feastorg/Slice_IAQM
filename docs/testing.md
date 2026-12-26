@@ -9,10 +9,11 @@ The board is not built, so nothing has been measured.
 
 ## First power-up
 
-1. Before any power: with a meter, 8 to 9 ohm between +5V (Nano pin 5V) and pin 1 of U1. More
-   than 9 ohm means a bad joint at R27: do not switch on,
-   +5V could rise far above 5 V.
-2. Without the Nano and the gas sensors: 12 V on J2, current-limited to 0.2 A. +5V reads 4.99 to 5.15 V
+1. Before any power, with a meter from pin 1 of U1:
+   - to +5V (Nano pin 5V): about 4 ohm. About 8 ohm means R27 or R29 is open, near 0 that one is
+     shorted. More than 9 ohm: do not switch on, +5V could rise far above 5 V.
+   - to GND: well above 100 ohm once the capacitors have charged. Near 0: do not switch on.
+2. Without the Nano and the gas sensors: 12 V on J2, current-limited to 0.2 A. +5V reads 5.00 to 5.15 V
    (with little load U1 runs up to 1 % high).
 3. With this Slice alone on the Loaf and nothing on its outputs: USB in, then switch the 12 V on,
    with an oscilloscope on +5V. The peak stays under 5.5 V. This once: normally switch the Loaf on
