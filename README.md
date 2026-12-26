@@ -8,8 +8,8 @@ DS3234 real-time clock with a coin cell, a level-shifted microSD card
 for logging, and an alarm buzzer. The sensor choices are listed in
 [`hardware/README.md`](hardware/README.md).
 
-**Do not order this board yet.** The makers' sheets for the MQ sensors and the
-DS3234 have not been read against it: see [Status](#status).
+**Do not order this board yet.** The DS3234's data sheet has not been read
+against it: see [Status](#status).
 
 **It is not a safety device.** A sensor that is missing, cold or broken reads
 near 0 V, the same as clean air. Never rely on it to warn people of carbon
@@ -40,32 +40,86 @@ parts, not connectors.
 | U4 MQ-136 H2S | Winsen MQ-136 | hydrogen sulfide |
 | U5 MQ-7 CO | Winsen MQ-7 | carbon monoxide, with the switched heater |
 
-U2-U4 are wired alike and take any MQ type with a 5 V heater, such as the
-MQ-4 (methane) or MQ-2 (smoke). All four share one schematic symbol, so its
-MPN field lists the four types. Each has a 4.7k load resistor (R6-R9); I have
-not checked that value for any of them, least of all the MQ-137.
+U2-U4 are wired alike and take any MQ type with a 5 V heater and pins on a
+9.5 mm circle, such as the MQ-4 (methane) or MQ-2 (smoke). An MQ-7 fits U5 only
+if its pins are on the 9.5 mm circle: Hanwei's sheet also shows a body with a
+17 mm one.
 
-**Heater supply.** The four heaters take up to about 0.94 A at 5 V, some 0.5 A
-from the Loaf's 12 V. Q3 connects their supply (+5VH) only while the 12 V is
-up: Q4 turns it on at 6 to 8.5 V. **On USB alone the gas sensors are off**,
-except the MQ-7's low phase, about 44 mA, if the sketch sets D8 HIGH. So the Nano's
-USB supply is not overloaded; the BME280, the ENS160, the clock and the card still
-work. **The buzzer is faint or silent on USB alone:** it needs 8 to 16 V, and only about
-4 V reaches it. A sketch cannot switch the heaters and has no input that
-tells it they are off. At 0.94 A up to 0.12 V is lost between U1 and
-the heaters (calculated): 0.06 V in Q3, about 0.035 V in the 5 V copper and 0.025 V in
-the ground return. They see about 4.83 V at worst and 4.9 V typically. Whether the
-sensors accept that is one more thing to check in Winsen's sheets.
+What the makers' sheets ask for, and what the board gives:
+
+| | U2 MQ-137, U3 MQ-8, U4 MQ-136 | U5 MQ-7 | On this board |
+| --- | --- | --- | --- |
+| Heater, high | 5.0 ± 0.1 V | 5 ± 0.1 V, 60 s | 4.93 to 5.09 V, U5 4.91 to 5.09 V |
+| Heater, low | none | 1.4 ± 0.1 V, 90 s | 1.38 to 1.49 V |
+| Heater resistance, cold | 29 ± 3 ohm | 33 ohm ± 5 % | 0.75 A at most for all four |
+| Load resistor in the test | 4.7k | 10k (5k to 47k) | R6-R8 4.7k, R9 10k |
+| Preheat before use | over 48 h | 48 h or more | |
+
+- **Editions I read:** Winsen's manuals for the MQ-8 (version 1.3), MQ-136 and
+  MQ-137 (version 1.4), and Hanwei's MQ-7 sheet of 2007. I found no Winsen sheet
+  for the MQ-7. The files are named in the
+  [manifest](https://github.com/CameronBrooks11/mq-gas-sensor/blob/main/datasheets/manifest.toml)
+  of my mq-gas-sensor library.
+- **The voltages are calculated,** from the parts' limits and the board's copper
+  at 60 °C. Nothing has been measured. U5's 4.91 V holds for full 35 µm copper: with 20 %
+  less copper and 0.2 A of other load it is 4.90 V.
+- **The upper limit rests on one table.** The AP63205's sheet gives 4.95 to 5.05 V in
+  continuous conduction, but no load curve for this type, and the curves of its sister
+  AP63200 sit about 3 % high. So measure each heater when you first switch them on
+  ([testing](docs/testing.md#gas-sensors)).
+- **Never give a heater more than 5.1 V.** Winsen warns of a damaged heater and a
+  changed sensitivity.
+- **After storage** Winsen asks for more preheat: 48 h after less than a month,
+  72 h up to six months and 168 h beyond.
+- **Hanwei parts:** its older sheets suggest higher load resistors: about 10k for
+  the MQ-8, 20k for the MQ-136 and 47k for the MQ-137. Change R6-R8 to match if you
+  fit Hanwei parts and use its curves.
+- **Pins:** 1.0 mm on a 9.5 mm circle, heater on 2 and 5, 1 joined to 3 and 4 to 6.
+  Winsen's MQ-8 manual gives no circle: the 9.5 mm are from its MQ-136 and MQ-137
+  manuals and from Hanwei's MQ-7 and MQ-8 (2009) sheets. The footprint agrees.
+  Solder by hand, 250 °C and under 3 s a pin (Winsen).
+
+**Heater supply.** The four heaters take at most 0.75 A, about 0.35 A from the
+Loaf's 12 V. R27 to R30 make U1 hold +5V at 5.05 V (5.00 to 5.10 V), because up
+to 0.08 V is lost on the way: 0.03 V in Q3 and Q5, 0.04 V in the copper and, for
+U5, 0.02 V in relay K1.
+
+R27 and R29 stand in parallel and R28 and R30 in series, so that no single one of
+them can let +5V run away:
+
+| Fault | +5V |
+| --- | --- |
+| none | 5.00 to 5.10 V |
+| R27 or R29 open, or R28 or R30 shorted | 5.04 to 5.15 V |
+| R27 or R29 shorted, or R28 or R30 open | 4.95 to 5.05 V |
+
+With little load add up to 0.05 V. At 5.20 V every part on +5V is still inside its
+limits: the LED D1 has the lowest, 5.3 V. I have not read the DS3234's. In the second
+row the heaters may see up to 5.14 V, just above what their sheets allow, and in the
+third 4.87 V at worst.
+
+**Not covered:** an open joint at U1's pin 1, or a solder bridge from that pin's net
+to GND. +5V can then rise far above 5 V. Check both before the first power-up
+([testing](docs/testing.md#first-power-up)).
+
+The Nano measures against its own 5 V, and the sensors run from nearly the same
+voltage, so a reading does not move with it: the sensors get less than 1 %
+below the Nano's. For readings in volts, take the Nano's 5 V as 5.02 V.
+
+Q3 and Q5 connect the heaters (+5VH) only while the 12 V is up: Q4 turns them on
+at 6 to 8.5 V. **On USB alone the gas sensors are off**, except the MQ-7's low phase,
+about 44 mA, if the sketch sets D8 HIGH. So the Nano's USB supply is not overloaded;
+the BME280, the ENS160, the clock and the card still work. **The buzzer is faint or
+silent on USB alone:** it needs 8 to 16 V, and only about 4 V reaches it. A sketch
+cannot switch the heaters and has no input that tells it they are off.
 
 **MQ-7 heater.** Relay K1 chooses the voltage. With D8 LOW, and at reset, the
 heater gets 5 V; with D8 HIGH it gets the low phase from the 1.8 V rail through
-R20. R20 is 8.2 ohm, which leaves 1.44 V on a 33 ohm heater and wastes about
-20 mW. For another heater, R20 = R_heater x (1.8 / V_low - 1), 0805. A shorted
+R20 (8.2 ohm): 1.44 V on a 33 ohm heater, 1.38 to 1.49 V over all tolerances.
+A sketch must run the cycle: **60 s LOW, then 90 s HIGH**, each within 1 s, and read A0 at
+the end of the 90 s. In other types R20 = R_heater x (1.8 / V_low - 1), 0805. A shorted
 heater puts 0.4 W into R20, which is a 0.125 W part: replace R20 after such a
 fault.
-
-Let the heaters warm up before trusting a reading, and longer after storage;
-the times are in the sensor maker's sheet.
 
 ## Nano pin map
 
@@ -90,7 +144,7 @@ the times are in the sensor maker's sheet.
 
 ## Status
 
-- Built: not yet built, and not to be ordered until the sheets below are read. The
+- Built: not yet built, and not to be ordered until the sheet below is read. The
   silkscreen title reads "BREAD Slice / Industrial Air / Quality Monitor /
   SLC_IAQM / G3 r1 12-2026".
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
@@ -108,18 +162,13 @@ the times are in the sensor maker's sheet.
   CO reading is wrong with no error.
 - Tested: no bench records yet.
 - Known issues:
-  - These values rest on sheets I have not read. Winsen's for the MQ-7, MQ-8,
-    MQ-136 and MQ-137: the MQ-7's low heater voltage (1.4 or 1.5 V) and heater
-    resistance (33 ohm), so R20; the heater currents and
-    how far below 5 V a heater may run; the load resistors R6-R9;
-    the pinout and pin circle; the warm-up times. The DS3234's: C13 (100 nF on
-    its supply), R15 and the pins tied to GND.
-  - U2-U5's holes are 1.2 mm. Their pins are 1.0 mm round in the 3D model; I have not
-    read Winsen's figure. At JLC's tolerance a 1.0 mm hole can come out at 0.92 mm.
+  - I have not read the DS3234's data sheet: C13 (100 nF on its supply), R15 and
+    the pins tied to GND rest on it.
+  - U2-U5's holes are 1.2 mm for 1.0 mm pins. At JLC's tolerance they are at least 1.12 mm.
   - Q1's and Q2's lead holes are 1.3 mm: Infineon allows a lead of 1.01 x 0.61 mm, which
     is 1.18 mm across its corners.
   - The BME280 and ENS160 sit beside the bus socket, about 40 mm from the gas
-    sensors and 30 mm from the buck. The heaters' 3 to 5 W still warm the
+    sensors and 30 mm from the buck. The heaters' 3 to 4 W still warm the
     case, so temperature reads somewhat high and humidity low.
   - [#9](https://github.com/feastorg/Slice_IAQM/issues/9): the buck's input
     parts, and a 3.3 V I2C connector behind a level translator.

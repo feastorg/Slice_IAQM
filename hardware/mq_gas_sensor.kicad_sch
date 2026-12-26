@@ -357,7 +357,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "The sensor requires Vh as it is\nused to supply standard working\ntemperature to the sensor.\nCan be AC or DC."
+	(text "Vh heats the sensor:\n5.0 V +-0.1 V, never more."
 		(exclude_from_sim no)
 		(at 131.572 76.962 0)
 		(effects
@@ -379,7 +379,7 @@
 		)
 		(uuid "578ae3f7-31a9-4c76-b189-d2dee840e9ff")
 	)
-	(text "Vc is the circuit voltage, takes DC.\nRL needs to be set accordingly.\nDatasheet uses 4.7kohm for 5V."
+	(text "Vc is the circuit voltage: 5.0 V +-0.1 V in the test.\nWinsen tests the MQ-8, MQ-136 and MQ-137\nwith RL = 4.7k."
 		(exclude_from_sim no)
 		(at 131.572 65.532 0)
 		(effects
@@ -685,7 +685,7 @@
 				)
 			)
 		)
-		(property "MPN" "U2 MQ-137; U3 MQ-8; U4 MQ-136; U5 MQ-7"
+		(property "MPN" "U2 MQ-137; U3 MQ-8; U4 MQ-136"
 			(at 157.48 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -737,10 +737,6 @@
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cab85a36-8baf-4341-ae39-bf466ad69f78"
 					(reference "U4")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/fe6fce18-dda6-45f5-ac36-63e733626505"
-					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -854,10 +850,6 @@
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cab85a36-8baf-4341-ae39-bf466ad69f78"
 					(reference "R8")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/fe6fce18-dda6-45f5-ac36-63e733626505"
-					(reference "R9")
 					(unit 1)
 				)
 			)
