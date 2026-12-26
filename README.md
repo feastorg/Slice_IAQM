@@ -61,7 +61,12 @@ What the makers' sheets ask for, and what the board gives:
   [manifest](https://github.com/CameronBrooks11/mq-gas-sensor/blob/main/datasheets/manifest.toml)
   of my mq-gas-sensor library.
 - **The voltages are calculated,** from the parts' limits and the board's copper
-  at 60 °C. Nothing has been measured.
+  at 60 °C. Nothing has been measured. U5's 4.91 V holds for full 35 µm copper: with 20 %
+  less copper and 0.2 A of other load it is 4.90 V.
+- **The upper limit rests on one table.** The AP63205's sheet gives 4.95 to 5.05 V in
+  continuous conduction, but no load curve for this type, and the curves of its sister
+  AP63200 sit about 3 % high. So measure each heater when you first switch them on
+  ([testing](docs/testing.md#gas-sensors)).
 - **Never give a heater more than 5.1 V.** Winsen warns of a damaged heater and a
   changed sensitivity.
 - **After storage** Winsen asks for more preheat: 48 h after less than a month,
@@ -70,7 +75,9 @@ What the makers' sheets ask for, and what the board gives:
   the MQ-8, 20k for the MQ-136 and 47k for the MQ-137. Change R6-R8 to match if you
   fit Hanwei parts and use its curves.
 - **Pins:** 1.0 mm on a 9.5 mm circle, heater on 2 and 5, 1 joined to 3 and 4 to 6.
-  The footprint agrees. Solder by hand, 250 °C and under 3 s a pin (Winsen).
+  Winsen's MQ-8 manual gives no circle: the 9.5 mm are from its MQ-136 and MQ-137
+  manuals and from Hanwei's MQ-7 and MQ-8 (2009) sheets. The footprint agrees.
+  Solder by hand, 250 °C and under 3 s a pin (Winsen).
 
 **Heater supply.** The four heaters take at most 0.75 A, about 0.35 A from the
 Loaf's 12 V. R27 to R30 make U1 hold +5V at 5.05 V (5.00 to 5.10 V), because up
@@ -92,12 +99,12 @@ row the heaters may see up to 5.14 V, just above what their sheets allow, and in
 third 4.87 V at worst.
 
 **Not covered:** an open joint at U1's pin 1, or a solder bridge from that pin's net
-to GND. +5V can then rise far above 5 V. Check with a meter before the first power-up
+to GND. +5V can then rise far above 5 V. Check both before the first power-up
 ([testing](docs/testing.md#first-power-up)).
 
 The Nano measures against its own 5 V, and the sensors run from nearly the same
-voltage, so a reading does not move with it: the sensors get 0.7 % less than
-the Nano at most. For readings in volts, take the Nano's 5 V as 5.02 V.
+voltage, so a reading does not move with it: the sensors get less than 1 %
+below the Nano's. For readings in volts, take the Nano's 5 V as 5.02 V.
 
 Q3 and Q5 connect the heaters (+5VH) only while the 12 V is up: Q4 turns them on
 at 6 to 8.5 V. **On USB alone the gas sensors are off**, except the MQ-7's low phase,
