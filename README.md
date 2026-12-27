@@ -8,9 +8,6 @@ DS3234 real-time clock with a coin cell, a level-shifted microSD card
 for logging, and an alarm buzzer. The sensor choices are listed in
 [`hardware/README.md`](hardware/README.md).
 
-**Do not order this board yet.** The DS3234's data sheet has not been read
-against it: see [Status](#status).
-
 **It is not a safety device.** A sensor that is missing, cold or broken reads
 near 0 V, the same as clean air. Never rely on it to warn people of carbon
 monoxide, hydrogen sulfide or any other gas.
@@ -28,7 +25,7 @@ parts, not connectors.
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J3 | (none) | microSD card slot, top edge, through the TXB0104 level shifter (U8) |
-| BT1 | CELL + UP | coin cell for the RTC (Keystone 3000 holder, 12 mm cell), top edge, + side up |
+| BT1 | CELL + UP | coin cell for the RTC (Keystone 3000 holder): CR1220, 3 V, never a rechargeable one, top edge, + side up |
 | J1 | 5V I2C not Qwiic (back) | JST SH, 4 pin: pin 1 GND, 2 +5V, 3 I2C_DAT, 4 I2C_CLK |
 
 ## Gas sensors
@@ -94,7 +91,7 @@ them can let +5V run away:
 | R27 or R29 shorted, or R28 or R30 open | 4.95 to 5.05 V |
 
 With little load add up to 0.05 V. At 5.20 V every part on +5V is still inside its
-limits: the LED D1 has the lowest, 5.3 V. I have not read the DS3234's. In the second
+limits: the LED D1 has the lowest, 5.3 V, and the DS3234 takes 5.5 V. In the second
 row the heaters may see up to 5.14 V, just above what their sheets allow, and in the
 third 4.87 V at worst.
 
@@ -103,7 +100,7 @@ to GND. +5V can then rise far above 5 V. Check both before the first power-up
 ([testing](docs/testing.md#first-power-up)).
 
 The Nano measures against its own 5 V, and the sensors run from nearly the same
-voltage, so a reading does not move with it: the sensors get less than 1 %
+voltage, so a reading does not move with it: the sensors' supply is less than 1 %
 below the Nano's. For readings in volts, take the Nano's 5 V as 5.02 V.
 
 Q3 and Q5 connect the heaters (+5VH) only while the 12 V is up: Q4 turns them on
@@ -120,6 +117,33 @@ A sketch must run the cycle: **60 s LOW, then 90 s HIGH**, each within 1 s, and 
 the end of the 90 s. In other types R20 = R_heater x (1.8 / V_low - 1), 0805. A shorted
 heater puts 0.4 W into R20, which is a 0.125 W part: replace R20 after such a
 fault.
+
+## Clock
+
+The numbers are from the DS3234's data sheet, 19-5339 Rev 4 (3/15).
+
+- **Cell:** a 3 V lithium CR1220. The DS3234 takes 2.0 to 3.8 V there, so never fit a
+  rechargeable cell. It draws 2.3 µA at most, averaged. A new cell does not start the
+  clock: it starts when the board first gets its 5 V.
+- **Fit the cell before you use the clock:** without it VBAT is open, which the sheet does
+  not allow.
+- **SPI:** mode 1 or 3, 4 MHz at most. The microSD card needs mode 0, so a sketch sets the
+  mode for each of them (`SPI.beginTransaction`).
+- **After power-up** the clock takes up to 0.3 s before it answers.
+- **At the first start** set the time and write 0x00 to register 8Fh. That clears OSF, the
+  flag for a stopped clock, and turns off the unused 32 kHz output, which otherwise also runs
+  from the cell. Read OSF (0Fh, bit 7) at every start: 1 means the time is not valid.
+- **With the 12 V and USB off** it keeps time from the cell, and SPI is blocked.
+- **R15, C21 and C22** slow the fall of the clock's supply at switch-off to 0.5 ms or more
+  (calculated). The sheet asks for 0.3 ms at least. R31 keeps the clock deselected until a
+  sketch drives D10. The cost: for about the last 0.5 ms at switch-off the Nano's HIGH on
+  SS is below the clock's guaranteed high level, 0.7 x its supply. I do not expect this to
+  matter, and a [test](docs/testing.md#clock) covers it.
+- **Footprint:** IC1's names the sheet's drawing and package code (210042-W20-H2). Its pad
+  rows are 9.42 mm apart, against 9.46 mm in LCSC's footprint for this part, with the same
+  pitch. I have not seen Maxim's drawing itself.
+- **Soldering:** two reflow passes at most, 260 °C, and no ultrasonic cleaning, which can
+  damage its crystal.
 
 ## Nano pin map
 
@@ -144,8 +168,7 @@ fault.
 
 ## Status
 
-- Built: not yet built, and not to be ordered until the sheet below is read. The
-  silkscreen title reads "BREAD Slice / Industrial Air / Quality Monitor /
+- Built: not yet built. The silkscreen title reads "BREAD Slice / Industrial Air / Quality Monitor /
   SLC_IAQM / G3 r1 12-2026".
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1. Hold J1 while the
@@ -154,16 +177,19 @@ fault.
 - Soldered by hand, front: A1, BT1, BZ1, C5, C6, D1, D3, D4, J2, J3, K1, Q1,
   Q2 and U2-U7. JLC places every part on the back. U6 and U7 have their
   pads underneath and need hot air.
+- **Solder BZ1 first, then D3 clear of it:** their bodies are only 0.2 mm apart.
 - **No screws through Q1 and Q2:** solder them only. Their metal tabs carry the
   switched side of the buzzer and of relay K1, and on the back the ground copper
   starts 2.25 mm from the hole's centre, under a screw's head; at Q2 the SPI track DO is
   almost as close. If a screw joins them, Q1
   sounds the buzzer all the time. Q2 holds K1 on, so U5's heater stays at 1.44 V and the
   CO reading is wrong with no error.
-- Tested: no bench records yet.
+- Tested: no bench records yet. The first board must still show ([testing](docs/testing.md)):
+  - +5V below 5.5 V when the 12 V comes on, and 4.90 to 5.10 V at every heater
+  - U5's low phase at 1.30 to 1.50 V
+  - the clock: SPI together with the card, the fall of its supply, and time kept from the cell
+  - the BME280 and the ENS160 through U12, the buzzer on 12 V and the e-stop input
 - Known issues:
-  - I have not read the DS3234's data sheet: C13 (100 nF on its supply), R15 and
-    the pins tied to GND rest on it.
   - U2-U5's holes are 1.2 mm for 1.0 mm pins. At JLC's tolerance they are at least 1.12 mm.
   - Q1's and Q2's lead holes are 1.3 mm: Infineon allows a lead of 1.01 x 0.61 mm, which
     is 1.18 mm across its corners.
