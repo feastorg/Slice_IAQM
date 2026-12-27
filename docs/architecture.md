@@ -11,4 +11,5 @@ Indoor Air Quality Monitor (IAQM) slice. Integrates BME280 (temp/humidity/pressu
 
 ## Firmware
 
-_Not yet developed._
+`firmware/` holds only a test sketch for the bench ([Testing](testing.md)). The product firmware is not
+yet developed.
