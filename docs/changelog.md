@@ -20,3 +20,8 @@ description: "Hardware and firmware revision history."
 - Initial schematic and PCB layout
 - BME280, ENS160, MQ gas sensor, RTC, microSD sub-circuits
 - 1.8V regulator for ENS160
+
+## Firmware
+
+### Unreleased
+- A bench test sketch in `firmware/`, for the steps of the [testing page](testing.md).

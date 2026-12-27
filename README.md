@@ -206,7 +206,10 @@ most), so it stays off while only USB feeds the Slice. USB still puts about 4 V 
 unpowered Loaf: do not plug USB into a Slice there. Unplug it before you switch the Loaf off: other
 Slices may lack this protection.
 
-Firmware: none yet (`firmware/` holds a placeholder).
+Firmware: `firmware/` holds a test sketch for the bench. It prints the raw sensor readings, the clock and the
+e-stop input, runs the MQ-7's heater cycle and the buzzer, and tests the card and the clock together;
+[Testing](docs/testing.md) uses it. It gives no gas readings and no alarm, it does not read the BME280 and the
+ENS160, and it has not run on hardware.
 
 **D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: U13 keeps
 such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
