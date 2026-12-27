@@ -7186,10 +7186,6 @@
 		(uuid "25d545dc-8f50-4573-922c-35ef5a2a3a19")
 	)
 	(no_connect
-		(at 76.2 99.06)
-		(uuid "2a483be4-b207-426a-b113-83ac960fdeda")
-	)
-	(no_connect
 		(at 27.94 142.24)
 		(uuid "40165eda-4ba6-4565-9bb4-b9df6dbb08da")
 	)
@@ -7860,16 +7856,6 @@
 			(type default)
 		)
 		(uuid "535bb5bf-c644-4872-8355-38c6218f5457")
-	)
-	(wire
-		(pts
-			(xy 87.63 99.06) (xy 76.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5608ff42-0513-483d-976f-f580ce10f13b")
 	)
 	(wire
 		(pts
@@ -9440,16 +9426,6 @@
 			(justify right bottom)
 		)
 		(uuid "7fdfd840-22d9-4e30-aa65-90ba81952568")
-	)
-	(label "SQW"
-		(at 76.2 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "85ded80e-9e51-45ea-9a79-a98010f13483")
 	)
 	(label "MISO"
 		(at 16.51 175.26 0)
@@ -18323,16 +18299,6 @@
 		(pin "GND" input
 			(at 87.63 113.03 180)
 			(uuid "f83831f1-5051-4a7d-a68d-f60e39673e20")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "INT{slash}SQW" input
-			(at 87.63 99.06 180)
-			(uuid "fc48c22e-3811-4b1d-a0c6-0a85b4e1e43f")
 			(effects
 				(font
 					(size 1.27 1.27)
