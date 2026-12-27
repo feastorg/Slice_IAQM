@@ -125,6 +125,8 @@ The numbers are from the DS3234's data sheet, 19-5339 Rev 4 (3/15).
 - **Cell:** a 3 V lithium CR1220. The DS3234 takes 2.0 to 3.8 V there, so never fit a
   rechargeable cell. It draws 2.3 µA at most, averaged. A new cell does not start the
   clock: it starts when the board first gets its 5 V.
+- **Fit the cell before you use the clock:** without it VBAT is open, which the sheet does
+  not allow.
 - **SPI:** mode 1 or 3, 4 MHz at most. The microSD card needs mode 0, so a sketch sets the
   mode for each of them (`SPI.beginTransaction`).
 - **After power-up** the clock takes up to 0.3 s before it answers.
@@ -134,7 +136,12 @@ The numbers are from the DS3234's data sheet, 19-5339 Rev 4 (3/15).
 - **With the 12 V and USB off** it keeps time from the cell, and SPI is blocked.
 - **R15, C21 and C22** slow the fall of the clock's supply at switch-off to 0.5 ms or more
   (calculated). The sheet asks for 0.3 ms at least. R31 keeps the clock deselected until a
-  sketch drives D10.
+  sketch drives D10. The cost: for about the last 0.5 ms at switch-off the Nano's HIGH on
+  SS is below the clock's guaranteed high level, 0.7 x its supply. I do not expect this to
+  matter, and a [test](docs/testing.md#clock) covers it.
+- **Footprint:** IC1's names the sheet's drawing and package code (210042-W20-H2). Its pad
+  rows are 9.42 mm apart, against 9.46 mm in LCSC's footprint for this part, with the same
+  pitch. I have not seen Maxim's drawing itself.
 - **Soldering:** two reflow passes at most, 260 °C, and no ultrasonic cleaning, which can
   damage its crystal.
 
@@ -170,6 +177,7 @@ The numbers are from the DS3234's data sheet, 19-5339 Rev 4 (3/15).
 - Soldered by hand, front: A1, BT1, BZ1, C5, C6, D1, D3, D4, J2, J3, K1, Q1,
   Q2 and U2-U7. JLC places every part on the back. U6 and U7 have their
   pads underneath and need hot air.
+- **Solder BZ1 first, then D3 clear of it:** their bodies are only 0.2 mm apart.
 - **No screws through Q1 and Q2:** solder them only. Their metal tabs carry the
   switched side of the buzzer and of relay K1, and on the back the ground copper
   starts 2.25 mm from the hole's centre, under a screw's head; at Q2 the SPI track DO is
@@ -180,9 +188,8 @@ The numbers are from the DS3234's data sheet, 19-5339 Rev 4 (3/15).
   - +5V below 5.5 V when the 12 V comes on, and 4.90 to 5.10 V at every heater
   - U5's low phase at 1.30 to 1.50 V
   - the clock: SPI together with the card, the fall of its supply, and time kept from the cell
+  - the BME280 and the ENS160 through U12, the buzzer on 12 V and the e-stop input
 - Known issues:
-  - The DS3234's sheet names its package drawing and land pattern but does not show them. I
-    have not compared IC1's footprint with them.
   - U2-U5's holes are 1.2 mm for 1.0 mm pins. At JLC's tolerance they are at least 1.12 mm.
   - Q1's and Q2's lead holes are 1.3 mm: Infineon allows a lead of 1.01 x 0.61 mm, which
     is 1.18 mm across its corners.

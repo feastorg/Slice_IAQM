@@ -51,3 +51,12 @@ The limits are from the DS3234's data sheet, 19-5339 Rev 4.
 3. Oscilloscope on C13, USB out, 12 V off: from 2.70 to 2.45 V the voltage takes 0.3 ms or more. My
    calculation gives 0.5 ms or more.
 4. 12 V and USB off for a day, then on: the time is right and OSF is 0.
+5. Switch the 12 V off 20 times while the card is being written, USB out: the time stays right.
+
+## Air sensors, buzzer and e-stop
+
+1. JP1 and JP2 as built (1-2), read from the Loaf's controller: the BME280 answers at 0x77 and the ENS160
+   at 0x52, both through U12, and their values are plausible.
+2. 12 V on, D7 HIGH: BZ1 is loud. D7 LOW: it is silent.
+3. D2 as a plain input: HIGH while the stack runs, LOW while the e-stop is pressed, HIGH again after its
+   release.
