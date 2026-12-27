@@ -32,9 +32,22 @@ The limits are the makers': Winsen's manuals for the MQ-8 (version 1.3), MQ-136 
    - Above 5.10 V at a heater: switch off and bridge R27. That takes 0.047 V off +5V.
    - Still above: switch off and leave the 12 V off. The bridge has brought +5V down to U1's own voltage,
      so U1 is above its 5.05 V limit: replace it, remove the bridge and measure again.
-   - Below 4.90 V: note +5V at the Nano and the voltage at the sensor, and do not use the readings of that
-     sensor until the loss between them is found.
+     If a second U1 is also above, stop: the type runs high and the divider has to change.
+   - Below 4.90 V: if the Nano's 5V is below 4.95 V, check R27 to R30 first: one shorted in the pair or
+     one open in the series lowers +5V. Otherwise note +5V at the Nano and the voltage at the sensor, and
+     do not use the readings of that sensor until the loss between them is found.
 2. D8 HIGH: 1.30 to 1.50 V between pins 2 and 5 of U5.
 3. Before any calibration, preheat for 48 h or more: 72 h after one to six months of storage, 168 h
    after longer.
 4. MQ-7: run the cycle of 60 s LOW and 90 s HIGH on D8 all that time. Read A0 at the end of the 90 s.
+
+## Clock
+
+The limits are from the DS3234's data sheet, 19-5339 Rev 4.
+
+1. CR1220 fitted, + up, then 12 V on: set the time and clear OSF ([README](../README.md#clock)). It counts
+   seconds, and OSF stays 0.
+2. Write and read the microSD card and the clock in turn, each in its own SPI mode: no wrong byte in either.
+3. Oscilloscope on C13, USB out, 12 V off: from 2.70 to 2.45 V the voltage takes 0.3 ms or more. My
+   calculation gives 0.5 ms or more.
+4. 12 V and USB off for a day, then on: the time is right and OSF is 0.
